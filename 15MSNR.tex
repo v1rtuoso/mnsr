@@ -191,20 +191,70 @@ Formular je sadržao 19 pitanja, dva od kojih su zasebno ocenjivala po 5 stavki,
 Pitanja su bila podeljena u 4 sekcije koje odgovaraju na određena istraživačka pitanja:
 \begin{itemize}
 \item 
-1. Demografska pitanja - daju nam odgovor na IP1 i generalne informacije o demografiji naših ispitanika
+\textbf{1. Demografska pitanja} - daju nam odgovor na IP1 i generalne informacije o demografiji naših ispitanika
 \item 
-2. Pitanja vezana za način korišćenja LLM-a - daju nam odgovore na IP2-3
+\textbf{2. Pitanja vezana za način korišćenja LLM-a} - daju nam odgovore na IP2-3
 \item 
-3. Pitanja vezana za efikasnost LLM-ova i lične sposobnosti - daju nam odgovor na IP4
+\textbf{3. Pitanja vezana za efikasnost LLM-ova i lične sposobnosti} - daju nam odgovor na IP4
 \item 
-4. Pitanja za ispitanike koji ne koriste LLM-ove - daju nam odgovor na IP5-6
+\textbf{4. Pitanja za ispitanike koji ne koriste LLM-ove} - daju nam odgovor na IP5-6
 \end{itemize}
 \subsection{Uzorak}
 Anketa je bila otvorena od 20. do 30. novembra 2026. godine, i za to vreme je prikupila 30 odgovora. Anketu su popunjavali studenti koji su dobrovoljno prihvatili poziv bez ikakve nadoknade, pa uzorak nije slučajan i rezultati ne opisuju sve studente.
 
 
 \section{Rezultati}
-\label{sec:citiranje} 
+\label{sec:rezultati} 
+
+\subsection{Ispitanici}
+\label{subsec:ispitanici}
+
+Anketu je popunilo 30 studenata. Njihovi odgovori na tri opšta pitanja
+prikazani su u Tabeli~\ref{tab:ispitanici}. Većina ispitanika programira duže
+od pet godina, računajući i period pre fakulteta, i programira bar nekoliko
+puta nedeljno. Iako su studenti, ispitanici uglavnom nisu početnici u
+programiranju, pa rezultate treba tumačiti kao iskustva studenata koji već duže
+programiraju.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Iskustvo u programiranju i učestalost programiranja i korišćenja LLM-a (n = 30)}
+\label{tab:ispitanici}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+\textbf{Odgovor} & \textbf{Broj} & \textbf{\%} \\
+\midrule
+\multicolumn{3}{@{}l}{\textit{Koliko dugo programira}} \\
+\quad Više od 5 godina   & 23 & 76,7 \\
+\quad 3--5 godina        & 3  & 10,0 \\
+\quad 1--2 godine        & 3  & 10,0 \\
+\quad Manje od 1 godine  & 1  & 3,3  \\
+\midrule
+\multicolumn{3}{@{}l}{\textit{Koliko često programira}} \\
+\quad Svakodnevno             & 8  & 26,7 \\
+\quad Nekoliko puta nedeljno  & 12 & 40,0 \\
+\quad Nekoliko puta mesečno   & 6  & 20,0 \\
+\quad Jednom mesečno          & 1  & 3,3  \\
+\quad Ređe od jednom mesečno  & 3  & 10,0 \\
+\midrule
+\multicolumn{3}{@{}l}{\textit{Koliko često koristi LLM za otklanjanje grešaka}} \\
+\quad Svakodnevno             & 8  & 26,7 \\
+\quad Nekoliko puta nedeljno  & 7  & 23,3 \\
+\quad Nekoliko puta mesečno   & 8  & 26,7 \\
+\quad Jednom mesečno          & 2  & 6,7  \\
+\quad Ređe od jednom mesečno  & 1  & 3,3  \\
+\quad Nikada                  & 4  & 13,3 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+LLM za otklanjanje grešaka koristi velika većina ispitanika, a polovina ga
+koristi bar nekoliko puta nedeljno. Ispitanici koji češće programiraju češće
+koriste i LLM (Spearmanov koeficijent korelacije \(\rho = 0{,}49\);
+\(p \approx 0{,}006\)) \cite{field2018}. Od 20 ispitanika koji programiraju bar
+nekoliko puta nedeljno, njih 13 LLM koristi takođe bar nekoliko puta nedeljno,
+a među preostalih deset takvih je dvoje.
 
 \subsection{Reakcije na pronalaženje grešaka u kodu}
 
@@ -213,7 +263,7 @@ Pitanja u ovoj sekciji su namenjena da testiramo načine reagovanja studenata na
 \begin{itemize}
 \item
 \textbf{Kada primetite da vaš program ima grešku ili daje pogrešan rezultat, šta najčešće prvo uradite?} \newline
-Rezultati ukazuju na relativno manji procenat ljudi koji će se odmah obratiti LLM-u, ali vredi pomenuti da je veliki udeo u tome ima većina koja preferira da samostalno analizira kod (53.8\%). Ukoliko posmatramo samo one kandidate koji će se odmah obratiti drugim izvorima, primećujemo da LLM-ovi duplo češće bivaju odabrani u odnosu na alternativne izvore, reprezentovanih sa 30.8\% naspram 15.4\% totalnih odgovora.
+Rezultati ukazuju na relativno manji procenat ljudi koji će se odmah obratiti LLM-u, ali vredi pomenuti da veliki udeo u tome ima većina koja preferira da samostalno analizira kod (53.8\%). Ukoliko posmatramo samo one kandidate koji će se odmah obratiti drugim izvorima, primećujemo da LLM-ovi duplo češće bivaju odabrani u odnosu na alternativne izvore, reprezentovanih sa 30.8\% naspram 15.4\% totalnih odgovora.
 \item
 \textbf{Koliko dugo u proseku pokušavate samostalno da otklonite grešku pre nego što zatražite pomoć od LLM-a?} \newline
 Rezultati ukazuju da bi se trećina (34.6\%) ispitanika u prvih 5 minuta obratila LLM-u za pomoć pri otklanjanju greške, dok će taj broj porasti na preko tri četvrtine (76.9\%) do 15-og minuta.\newline
@@ -221,6 +271,8 @@ Upareno s prethodnim pitanjem, možemo posmatrati individualne odgovore kako bis
 Na primer, korisnici koji su izjasnili da im je prva opcija debager ili analogni alat su izjasnili da im treba 5-30 minuta da se obrate LLM-u za podršku, dok je pola ispitanika koji su pretraživali kroz internet ili dokumentaciju bili voljni da čekaju više od 30 minuta pre obraćanja LLM-u. Mora biti prihvaćeno doduše da bi zasnivanje bilo kakvih zaključaka o korelaciji među ovim odgovorima na ovako malom broju ispitanika koji su se za njih izjasnili (3 za debagere i 4 za internet i dokumentaciju) bilo brzopleto i ne verodostojno.
 \newline
 U radu Haka i saradnika \cite{Hak}, pronađeno je da rad na problemima sa kojima studenti nisu već upoznati, ili pitanjima otvorenog tipa smanjuje vreme do prvog korišćenja LLM-a, kao i šansu njegovog korišćenja. Iako su njihovi zaključci bili zasnovani na rešavanju opštih programerskih problema, vredi držati na umu mogućnost ove veze i pri problemu otklanjanja grešaka u kodu, pa i toga da rezultati koje smo dobili u solidnoj meri mogu zavisiti od vrste koda na kojima ispitanici često rade, i njihom razumevanju istih.
+
+
 
 \begin{figure}[htbp]
 \centering
@@ -230,6 +282,174 @@ U radu Haka i saradnika \cite{Hak}, pronađeno je da rad na problemima sa kojima
 \end{figure}
 
 \end{itemize}
+
+\subsection{Neuspešne ispravke i zadovoljstvo kvalitetom ispravki}
+\label{subsec:neuspeh-zadovoljstvo}
+
+Kvalitet ispravki koje predlaže LLM ispitan je pomoću dva pitanja. Prvo pitanje
+meri koliko često ispravka ne reši problem ili napravi novu grešku; takve
+ispravke u daljem tekstu nazivamo neuspešnim. Drugo pitanje meri koliko su
+ispitanici u proseku zadovoljni kvalitetom ispravki. Na oba pitanja odgovorilo
+je svih 26 ispitanika iz drugog dela ankete. Odgovori sa obe verbalne skale
+pretvoreni su u brojeve od 1 do 5: od „nikad“ do „uvek“, odnosno od „potpuno
+nezadovoljan/na“ do „potpuno zadovoljan/na“. Za obe skale izračunati su prosek
+(M), medijana (Mdn) i standardna devijacija (SD). Odgovori na oba pitanja
+ukršteni su u Tabeli~\ref{tab:neuspeh-zadovoljstvo}: redovi prikazuju
+učestalost neuspešnih ispravki, a kolone zadovoljstvo njihovim kvalitetom.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Učestalost neuspešnih ispravki i zadovoljstvo kvalitetom ispravki (broj ispitanika, n = 26)}
+\label{tab:neuspeh-zadovoljstvo}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & \multicolumn{5}{c}{\textbf{Zadovoljstvo kvalitetom ispravki}} & \\
+\cmidrule(lr){2-6}
+\begin{tabular}[b]{@{}l@{}}\textbf{Neuspešne}\\\textbf{ispravke}\end{tabular}
+ & \begin{tabular}[b]{@{}c@{}}Potpuno\\nezadovoljni\end{tabular}
+ & \begin{tabular}[b]{@{}c@{}}Delimično\\nezadovoljni\end{tabular}
+ & \begin{tabular}[b]{@{}c@{}}Ni zadovoljni\\ni nezadovoljni\end{tabular}
+ & \begin{tabular}[b]{@{}c@{}}Delimično\\zadovoljni\end{tabular}
+ & \begin{tabular}[b]{@{}c@{}}Potpuno\\zadovoljni\end{tabular}
+ & \textbf{Ukupno} \\
+\midrule
+Nikad     & 0 & 0 & 0 & 0  & 0 & 0  \\
+Retko     & 0 & 1 & 0 & 1  & 1 & 3  \\
+Povremeno & 0 & 0 & 1 & 12 & 3 & 16 \\
+Često     & 0 & 0 & 1 & 6  & 0 & 7  \\
+Uvek      & 0 & 0 & 0 & 0  & 0 & 0  \\
+\midrule
+Ukupno    & 0 & 1 & 2 & 19 & 4 & 26 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\FloatBarrier
+
+Neuspešnu ispravku doživeo je svaki ispitanik, ali najčešće povremeno: ovaj
+odgovor izabralo je više od polovine ispitanika. Svi odgovori skoncentrisani su
+u tri srednje vrednosti skale (M = 3,15; Mdn = 3; SD = 0,61). Ispitanici se, dakle,
+uglavnom slažu: neuspešne ispravke su uobičajen, ali ne i stalan deo rada sa
+LLM-om.
+
+Zadovoljstvo kvalitetom ispravki je umereno visoko. Ocenu 4 ili 5 dalo je 23
+ispitanika, odnosno 88,5\% (M = 4,00; Mdn = 4; SD = 0,63). Ipak, preovlađuje delimično zadovoljstvo, dok je potpuno
+zadovoljnih znatno manje. Ispitanici su, dakle, kvalitetom ispravki zadovoljni,
+ali najčešće samo delimično.
+
+Iskustvo sa neuspešnim ispravkama i zadovoljstvo ne isključuju se. Od 26
+ispitanika, njih 21 (80,8\%) navodi da im se neuspešne ispravke dešavaju
+povremeno ili često, a da su ipak delimično ili potpuno zadovoljni
+(Tabela~\ref{tab:neuspeh-zadovoljstvo}). U tabeli se ne uočava ni da
+zadovoljstvo opada sa učestalošću neuspešnih ispravki: jedini nezadovoljan
+ispitanik nalazi se u redu „retko“, a i u redu „često“ preovlađuje delimično
+zadovoljstvo. Isto pokazuje
+i Spearmanov koeficijent korelacije, prema kome između ova dva
+odgovora nema povezanosti (\(\rho = -0{,}14\); \(p \approx 0{,}48\)). Ni
+učestalost neuspešnih ispravki ni zadovoljstvo nisu povezani sa time koliko
+često ispitanici koriste LLM za otklanjanje grešaka (\(\rho = 0{,}08\),
+odnosno \(\rho = 0{,}06\)). Moguće je da ispitanici ne očekuju da svaka
+ispravka bude tačna, pa povremene neuspehe ne smatraju razlogom za
+nezadovoljstvo. Anketa, međutim, ne sadrži pitanje o očekivanjima, pa se ovo
+tumačenje ne može proveriti.
+
+Ovi rezultati daju kontekst za pitanje o tome koliko često ispitanici
+proveravaju ispravku pre nego što je prihvate, koje je analizirano u odeljku o
+proveri ispravki. Pošto je neuspešnu ispravku doživeo svaki ispitanik, svi su
+imali razloga da ispravke proveravaju. Oni kojima se neuspešne ispravke
+dešavaju češće proveravaju ispravke nešto redovnije, ali je ova povezanost
+slaba i nije statistički značajna (\(\rho = 0{,}34\); \(p \approx 0{,}09\)).
+Zato se na osnovu ovih podataka ne može tvrditi da su učestalost neuspešnih
+ispravki i učestalost provere povezane. Jedan razlog je mali broj ispitanika.
+Drugi je to što ispravke često ili uvek proverava 22 od 26 ispitanika, pa među
+njima nema dovoljno razlika na kojima bi se povezanost mogla pokazati. Sličan
+smer povezanosti zabeležen je i u anketi među 157 studenata softverskog
+inženjerstva: ispitanici koji su procenjivali da kod koji generiše LLM češće
+radi bez izmena ulagali su manje truda u njegovu proveru
+(\(\rho = -0{,}21\); \(p = 0{,}008\)) \cite{weerasinghe2026}. Pitanja u tom
+istraživanju postavljena su drugačije, pa njegov rezultat ne potvrđuje naš,
+ali pokazuje da se ista veza na većem uzorku može uočiti. Treba
+imati u vidu i da pitanje o neuspešnim ispravkama obuhvata i ispravke koje ne
+reše problem i ispravke koje naprave novu grešku, pa rezultati opisuju neuspeh
+ispravki u celini, bez razlikovanja ove dve vrste.
+
+\subsection{Situacije u kojima LLM nije pomogao}
+\label{subsec:neuspesi-opisi}
+
+Na kraju drugog dela ankete ispitanici su mogli da opišu situaciju u kojoj im
+LLM nije pomogao da otklone grešku i da navedu kako su dalje postupili. Na ovo
+neobavezno otvoreno pitanje odgovorilo je 10 od 26 ispitanika (38,5\%).
+Odgovori su grupisani prema temama koje se u njima ponavljaju
+\cite{uputstvoak}, i to po dve osnove: kakav je bio neuspeh i kako je
+ispitanik dalje postupio. Jedan odgovor može da opiše više vrsta neuspeha, ali
+je po daljem postupanju svrstan samo u jednu kategoriju, prema tome kako je
+problem na kraju rešen. Rezultat grupisanja prikazan je u
+Tabeli~\ref{tab:neuspesi-teme}, a citati odgovora navedeni su u izvornom
+obliku.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Teme u opisima situacija u kojima LLM nije pomogao (broj odgovora, n = 10)}
+\label{tab:neuspesi-teme}
+\begin{tabular}{@{}lr@{}}
+\toprule
+\textbf{Tema} & \textbf{Broj odgovora} \\
+\midrule
+\multicolumn{2}{@{}l}{\textit{Vrsta neuspeha (neki odgovori opisuju više vrsta, pa je zbir veći od 10)}} \\
+\quad Predložena rešenja ne rešavaju problem & 5 \\
+\qquad od toga ponavljanje istih rešenja & 4 \\
+\quad Složen problem ili nedostatak konteksta & 3 \\
+\quad Pogrešna dijagnoza greške & 2 \\
+\quad Specifična oblast ili alat & 2 \\
+\quad Vrsta neuspeha nije opisana & 2 \\
+\midrule
+\multicolumn{2}{@{}l}{\textit{Dalje postupanje (svaki odgovor je u tačno jednoj kategoriji)}} \\
+\quad Samostalno rešavanje & 3 \\
+\quad Pomoć kolege & 2 \\
+\quad Nastavak rada sa LLM-om uz drugačiji pristup & 2 \\
+\quad Drugi izvor (tuđi kod) & 1 \\
+\quad Nije navedeno & 2 \\
+\midrule
+Ukupno (dalje postupanje) & 10 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Najčešće opisan neuspeh jeste da LLM predlaže rešenja koja ne rešavaju
+problem, pri čemu ih uglavnom ponavlja. Ispitanici ovu pojavu opisuju izrazom
+„vrti se u krug“: jedan navodi da „u nekim kompleksnijim programima ume skroz
+da se zbuni i vrti se u krug predlazuci nebitne popravke“. Kao razlog neuspeha
+ispitanici navode složenost programa ili to što LLM nema potreban kontekst, na
+primer: „dešavalo se da me vrti u krug jer ne zna neki bitan kontekst“. Ređe je
+opisana pogrešna dijagnoza, a jedan ispitanik ističe problem suprotan
+očekivanom: „Vise mi se desilo obrnuto, da pronalazi ’greške’ u kodu koji nema
+grešku.“ Neuspesi su opisani i u specifičnim oblastima, kao što su formalni
+dokazi u alatu Isabelle i povezivanje biblioteka u C++ projektu.
+
+Kada LLM nije pomogao, ispitanici su problem najčešće rešavali bez njega. Od
+osam odgovora koji navode dalji postupak, u pet je problem rešen bez LLM-a:
+samostalno, uz pomoć kolege ili pronalaženjem tuđeg koda za isti problem.
+Jedan ispitanik navodi da je posle neuspešnog pokušaja da LLM-u objasni grešku
+„3 sata piljio u svoj kod i shvatio“. U preostala tri odgovora ispitanici su
+nastavili da koriste LLM, ali na drugačiji način: drugačije su formulisali
+problem, zajedno sa modelom tražili moguće uzroke ili je kolega isti problem
+rešio drugim alatom zasnovanim na LLM-u. Jedan odgovor pokazuje da LLM može
+ponovo postati koristan kada se problem razloži: ispitanik je dokaz najpre
+uradio na papiru, a zatim, kada bi naišao na problem, „ai je znao kako može da
+pomogne“. Ton odgovora je pretežno neutralan i opisan: ispitanici navode šta
+se dogodilo i kako su postupili, a nijedan odgovor ne odbacuje LLM kao alat.
+
+Ovi odgovori pokazuju kakve situacije stoje iza neuspešnih ispravki opisanih u
+odeljku~\ref{subsec:neuspeh-zadovoljstvo}: LLM najčešće ne uspeva kada je
+problem složen ili mu nedostaje kontekst, a tada često ponavlja slične
+predloge. Iako su svi ispitanici naveli da su bar retko dobili neuspešnu
+ispravku, svoju situaciju opisalo je samo njih deset, jer pitanje nije bilo
+obavezno. Zato se iz ovih odgovora vidi kakvi neuspesi postoje i kako su
+ispitanici postupali, ali ne i koliko su oni česti. Na primer, broj odgovora u
+kojima se LLM vrti u krug ne pokazuje koliko je ispitanika imalo takvo
+iskustvo, jer ostali ispitanici svoje situacije nisu opisali.
 
 \section{Slike, tabele i dijagrami}
 \label{sec:prikazi}
@@ -365,6 +585,28 @@ Jade Hak, Nathaniel Lam Johnson, Matin Amoozadeh, Amin Alipour, Souti Chattopadh
 \textit{Observing Without Doing: Pseudo-Apprenticeship Patterns in
 Student LLM Use}.
 Dostupno na: \url{https://arxiv.org/pdf/2510.04986}.
+
+\bibitem{field2018}
+Andy Field
+\textit{Discovering Statistics Using IBM SPSS Statistics}.
+5. izdanje, SAGE Publications, 2018.
+
+\bibitem{weerasinghe2026}
+Pamali D. Weerasinghe, Roshan N. Rajapakse, Isuru Dharmadasa, Chamath Keppitiyagama
+\textit{A Mixed-Method Empirical Study of LLM Assistance in Software Engineering Workflows}.
+U: Proceedings of the 21st International Conference on Evaluation of Novel
+Approaches to Software Engineering (ENASE 2026), tom 1, str. 210--222.
+SciTePress, 2026. ISBN 978-989-758-828-0.
+Dostupno na: \url{https://doi.org/10.48550/arXiv.2609.04214}.
+
+\bibitem{liu2026}
+Yan Liu and He Wang,
+``Who on earth is using Generative AI?''
+\textit{World Development},
+vol. 199, p. 107260, 2026.
+ISSN: 0305-750X.
+DOI: \url{https://doi.org/10.1016/j.worlddev.2025.107260}.
+Dostupno na: \url{https://www.sciencedirect.com/science/article/pii/S0305750X25003468}.
 
 \end{thebibliography}
 
