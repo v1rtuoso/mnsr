@@ -23,6 +23,7 @@
 \usetikzlibrary{arrows.meta,positioning}
 \usepackage{titlesec,fancyhdr}
 \usepackage[most]{tcolorbox}
+\usepackage{xurl}
 \usepackage{hyperref}
 \usepackage{bookmark}
 
@@ -155,7 +156,7 @@ Ovo je \textbf{obavezan šablon za pisanje seminarskog rada}. Sadrži osnovna up
 \section{Uvod}
 \label{sec:uvod}
 
-Od kako su alati zasnovani na velikim jezičkim modelima (eng. large language models, LLM) postali široko rasprostranjeni, njihov uticaj na polje programiranja je izuzetno bio velik, pa se prirodno postavljaju pitanja o obimu i vrsti njihovog uticaja na njegove pojedinačne aspekte. Jedan od izuzetno bitnih aspekata programiranja je upravo otklanjanje grešaka kada se na njih naiđe. Naime, greške u kodu su istorijski znane da dovode do mnogih problema, kako sigurnosnih, tako i finansijskih \cite{camridgeBillions}, što ukazuje na veliki broj prilika da se ova tehnologija, koju sve veći broj programera koristi, koristi i u svrhu njihovog suzbijanja.
+Od kako su alati zasnovani na velikim jezičkim modelima (eng. large language models, LLM) postali široko rasprostranjeni \cite{{liu2026}}, njihov uticaj na polje programiranja je bio izuzetno velik, pa se prirodno postavljaju pitanja o obimu i vrsti njihovog uticaja na njegove pojedinačne aspekte. Jedan od izuzetno bitnih aspekata programiranja je upravo otklanjanje grešaka kada se na njih naiđe. Naime, greške u kodu su istorijski znane da dovode do mnogih problema, kako sigurnosnih, tako i finansijskih \cite{camridgeBillions}, što ukazuje na veliki broj prilika da se ova tehnologija, koju sve veći broj programera koristi, koristi i u svrhu njihovog suzbijanja.
 \newline
 Već su napravljeni mnogi istraživački radovi na slične teme. U anketi Sergeyuk i saradnika \cite{Sergeyuk} urađenoj sa 481 ispitanikom za primer, možemo videti da svega 24.7\% ispitanika nije koristilo veštačku inteligenciju u korist pisanja testova, dok je solidno više ispitanika, čak 34.5\%, odbilo korišćenje istih asistenata u svrhe trijažiranja bagova (eng. bug triaging). Bez ulaženja u razloge za tu razliku, jasno je i oljni izvodalje da u oba aspekta koji su ključni delovi otklanjanja grešaka u kodu postoji određena većina koja koristi LLM alate za njihovu izradu, što daje motivaciju za ovaj rad.
 \newline
@@ -256,21 +257,21 @@ koriste i LLM (Spearmanov koeficijent korelacije \(\rho = 0{,}49\);
 nekoliko puta nedeljno, njih 13 LLM koristi takođe bar nekoliko puta nedeljno,
 a među preostalih deset takvih je dvoje.
 
-\subsection{Reakcije na pronalaženje grešaka u kodu}
+\subsection{Način korišćenja LLM-a}
+Pitanja u ovoj sekciji su namenjena analizi načina na koji studenti reaguju na pojavu greške, kao i specifičnosti korišćenja LLM-ova kada do iste dođe. 
 
-Pitanja u ovoj sekciji su namenjena da testiramo načine reagovanja studenata na pojavu greške u kodu, kao i količinu vremena koju oni samostalno posvete rešavanju problema pre okretanja LLM-ovima.
-\newline
-\begin{itemize}
-\item
 \textbf{Kada primetite da vaš program ima grešku ili daje pogrešan rezultat, šta najčešće prvo uradite?} \newline
 Rezultati ukazuju na relativno manji procenat ljudi koji će se odmah obratiti LLM-u, ali vredi pomenuti da veliki udeo u tome ima većina koja preferira da samostalno analizira kod (53.8\%). Ukoliko posmatramo samo one kandidate koji će se odmah obratiti drugim izvorima, primećujemo da LLM-ovi duplo češće bivaju odabrani u odnosu na alternativne izvore, reprezentovanih sa 30.8\% naspram 15.4\% totalnih odgovora.
-\item
+
 \textbf{Koliko dugo u proseku pokušavate samostalno da otklonite grešku pre nego što zatražite pomoć od LLM-a?} \newline
 Rezultati ukazuju da bi se trećina (34.6\%) ispitanika u prvih 5 minuta obratila LLM-u za pomoć pri otklanjanju greške, dok će taj broj porasti na preko tri četvrtine (76.9\%) do 15-og minuta.\newline
 Upareno s prethodnim pitanjem, možemo posmatrati individualne odgovore kako bismo saznali više o vezama među podacima.\newline
 Na primer, korisnici koji su izjasnili da im je prva opcija debager ili analogni alat su izjasnili da im treba 5-30 minuta da se obrate LLM-u za podršku, dok je pola ispitanika koji su pretraživali kroz internet ili dokumentaciju bili voljni da čekaju više od 30 minuta pre obraćanja LLM-u. Mora biti prihvaćeno doduše da bi zasnivanje bilo kakvih zaključaka o korelaciji među ovim odgovorima na ovako malom broju ispitanika koji su se za njih izjasnili (3 za debagere i 4 za internet i dokumentaciju) bilo brzopleto i ne verodostojno.
 \newline
 U radu Haka i saradnika \cite{Hak}, pronađeno je da rad na problemima sa kojima studenti nisu već upoznati, ili pitanjima otvorenog tipa smanjuje vreme do prvog korišćenja LLM-a, kao i šansu njegovog korišćenja. Iako su njihovi zaključci bili zasnovani na rešavanju opštih programerskih problema, vredi držati na umu mogućnost ove veze i pri problemu otklanjanja grešaka u kodu, pa i toga da rezultati koje smo dobili u solidnoj meri mogu zavisiti od vrste koda na kojima ispitanici često rade, i njihom razumevanju istih.
+
+
+
 
 
 
@@ -281,7 +282,27 @@ U radu Haka i saradnika \cite{Hak}, pronađeno je da rad na problemima sa kojima
 \label{fig:Hak}
 \end{figure}
 
-\end{itemize}
+
+
+\textbf{Provera ispravki koje predlaže LLM. \ref{fig:proveraispravki}}
+Rezultati pokazuju da čak 84,6\% ispitanika često ili uvek proverava ispravke koje predloži LLM. To ukazuje na to da studenti, uprkos oslanjanju na LLM prilikom otklanjanja grešaka, ne prihvataju njegove predloge bez provere. Iz ovoga možemo zaključiti da su studenti svesni mogućnosti da LLM generiše netačna ili neadekvatna rešenja.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.6\linewidth]{proveraispravki.png}
+\caption{}
+\label{fig:proveraispravki}
+\end{figure}
+
+
+\textbf{Način komunikacije sa LLM-om.}
+Prilikom otklanjanja grešaka studenti najčešće koriste LLM tako što mu prosleđuju poruku o grešci koju dobijaju (84,6\%), opisuju problem i očekivano ponašanje programa (61,5\%) ili šalju deo koda u kojem sumnjaju da postoji greška (50\%). Sa druge strane, samo 3,8\% ispitanika traži od LLM-a da objasni izvršavanje programa korak po korak, dok 19,2\% traži pronalaženje logičkih grešaka u svom pristupu. Na osnovu ovih rezultata možemo zaključiti da studenti LLM prvenstveno koriste za identifikovanje uzroka konkretnih grešaka i dobijanje predloga za njihovo otklanjanje, dok ga znatno ređe koriste za detaljnu analizu izvršavanja programa i pronalaženje grešaka u samoj logici svog rešenja.
+
+
+\textbf{Način provere predloženih ispravki.}
+Prilikom provere predloženih ispravki studenti se uglavnom oslanjaju na ponovno pokretanje programa (88,5\%) i pažljivo čitanje izmenjenog koda (80,8\%). Interesantno je da veoma mali broj ispitanika upoređuje predloge sa drugim izvorima, poput Stack Overflow-a i zvanične dokumentacije (svega 7,7\%, odnosno 3,8\% ispitanika). Ovo može ukazivati na promenu tradicionalnih navika u procesu rešavanja programerskih problema, gde direktna komunikacija sa LLM-om sve više zamenjuje samostalno pretraživanje različitih izvora informacija.
+
+
 
 \subsection{Neuspešne ispravke i zadovoljstvo kvalitetom ispravki}
 \label{subsec:neuspeh-zadovoljstvo}
@@ -450,106 +471,6 @@ obavezno. Zato se iz ovih odgovora vidi kakvi neuspesi postoje i kako su
 ispitanici postupali, ali ne i koliko su oni česti. Na primer, broj odgovora u
 kojima se LLM vrti u krug ne pokazuje koliko je ispitanika imalo takvo
 iskustvo, jer ostali ispitanici svoje situacije nisu opisali.
-
-\section{Slike, tabele i dijagrami}
-\label{sec:prikazi}
-
-Slike i tabele postavite u odgovarajuća okruženja, sa opisom i oznakom \verb|\label|. Na \textbf{svaku sliku i tabelu} pozovite se u tekstu pomoću \verb|\ref|. Primere u nastavku zamenite svojim prikazima.
-
-\subsection{Uključivanje gotove slike}
-
-Na slici~\ref{fig:pande} prikazane su pande. Za uključivanje slike potreban je paket \texttt{graphicx}, koji je već učitan u preambuli.
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=.43\linewidth]{panda.jpg}
-\caption{Pande.}
-\label{fig:pande}
-\end{figure}
-
-U izvoru je upotrebljena sledeća naredba:
-\begin{lstlisting}[language={[LaTeX]TeX},numbers=none]
-\includegraphics[width=.43\linewidth]{panda.jpg}
-\end{lstlisting}
-
-\subsection{Slika napravljena paketom TikZ}
-
-Slika~\ref{fig:pristupi} je primer dijagrama napravljenog paketom TikZ. Njegov kôd se nalazi direktno u ovom \texttt{.tex} fajlu. Promenite nazive elemenata i veze prema svojoj temi. Za ovaj primer u preambuli su učitani \texttt{tikz} i biblioteke \texttt{arrows.meta} i \texttt{positioning}; dokumentacija je na \href{https://ctan.org/pkg/pgf}{stranici paketa PGF/TikZ}.
-
-% TikZ slika je direktno u ovom .tex fajlu; nema dodatnog .tex fajla.
-\begin{figure}[htbp]
-\centering
-\begin{tikzpicture}[
-  blok/.style={draw=akcenat,fill=akcenat!5,rounded corners=2mm,
-    minimum height=12mm,text width=29mm,align=center,
-    font=\small\sffamily},
-  veza/.style={-{Stealth[length=2mm]},thick,draw=akcenat}
-]
-  \node[blok] (a) {Pristup A};
-  \node[blok,below=8mm of a] (b) {Pristup B};
-  \node[blok,right=18mm of a,yshift=-10mm] (p) {Poređenje};
-  \node[blok,right=18mm of p] (z) {Zaključak};
-  \draw[veza] (a.east) -- (p.west);
-  \draw[veza] (b.east) -- (p.west);
-  \draw[veza] (p) -- (z);
-\end{tikzpicture}
-\caption{Primer odnosa između pristupa, poređenja i zaključka.}
-\label{fig:pristupi}
-\end{figure}
-\FloatBarrier
-
-\subsection{Oblikovanje tabele}
-
-Tabela~\ref{tab:pristupi} pokazuje primer rasporeda kolona. Uporedive vrednosti poravnavajte dosledno; tekst se uobičajeno poravnava ulevo, a brojevi udesno. Sadržaj ćelija, zaglavlja i opis zamenite svojim podacima.
-
-\begin{table}[htbp]
-\centering
-\caption{Poređenje pristupa prema odabranim osobinama.}
-\label{tab:pristupi}
-\begin{tabularx}{\linewidth}{@{}lYY@{}}
-\toprule
-\textbf{Pristup} & \textbf{Osnovna osobina} & \textbf{Ograničenje} \\
-\midrule
-Pristup A & Unesite osobinu pristupa A. & Unesite ograničenje pristupa A. \\
-Pristup B & Unesite osobinu pristupa B. & Unesite ograničenje pristupa B. \\
-\bottomrule
-\end{tabularx}
-\end{table}
-\FloatBarrier
-
-\section{Uključivanje programskog koda}
-\label{sec:kod}
-
-Za programski kôd koristite paket \texttt{listings}. Dokumentacija je dostupna na \href{https://ctan.org/pkg/listings}{stranici paketa}. Primer za Python~3 dat je u listingu~\ref{lst:python}. Za drugi programski jezik promenite opciju \texttt{language} u odgovarajućem listingu.
-
-\begin{lstlisting}[language=Python,caption={Sabiranje celobrojnih argumenata komandne linije.},label={lst:python}]
-import sys
-
-try:
-    total = sum(int(arg) for arg in sys.argv[1:])
-    print("sum =", total)
-except ValueError:
-    print("Please supply integer arguments")
-\end{lstlisting}
-
-\section{Pregled razmatranih pristupa}
-\label{sec:razrada}
-
-Ovaj i naredne tekstove zamenite razradom svoje teme. Naslove i podnaslove prilagodite sadržaju rada.
-
-\subsection{Osnovne osobine pristupa}
-\label{subsec:osobine}
-
-Ovde unesite svoj tekst o razmatranim pristupima.
-
-\subsection{Prednosti i ograničenja}
-\label{subsec:ogranicenja}
-
-Ovde unesite svoj tekst o prednostima i ograničenjima pristupa.
-
-% Primer poziva na odeljke:
-% U odeljku~\ref{sec:razrada} predstavljeni su razmatrani pristupi,
-% a zakljucci su u odeljku~\ref{sec:zakljucak}.
 
 \section{Zaključak}
 \label{sec:zakljucak}
