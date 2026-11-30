@@ -203,7 +203,6 @@ Pitanja su bila podeljena u 4 sekcije koje odgovaraju na određena istraživačk
 \subsection{Uzorak}
 Anketa je bila otvorena od 20. do 30. novembra 2026. godine, i za to vreme je prikupila 30 odgovora. Anketu su popunjavali studenti koji su dobrovoljno prihvatili poziv bez ikakve nadoknade, pa uzorak nije slučajan i rezultati ne opisuju sve studente.
 
-
 \section{Rezultati}
 \label{sec:rezultati} 
 
@@ -336,8 +335,6 @@ Prilikom otklanjanja grešaka studenti najčešće koriste LLM tako što mu pros
 \textbf{Način provere predloženih ispravki.}
 Prilikom provere predloženih ispravki studenti se uglavnom oslanjaju na ponovno pokretanje programa (88,5\%) i pažljivo čitanje izmenjenog koda (80,8\%). Interesantno je da veoma mali broj ispitanika upoređuje predloge sa drugim izvorima, poput Stack Overflow-a i zvanične dokumentacije (svega 7,7\%, odnosno 3,8\% ispitanika). Ovo može ukazivati na promenu tradicionalnih navika u procesu rešavanja programerskih problema, gde direktna komunikacija sa LLM-om sve više zamenjuje samostalno pretraživanje različitih izvora informacija.
 
-
-
 \subsection{Neuspešne ispravke i zadovoljstvo kvalitetom ispravki}
 \label{subsec:neuspeh-zadovoljstvo}
 
@@ -383,15 +380,17 @@ Ukupno    & 0 & 1 & 2 & 19 & 4 & 26 \\
 \FloatBarrier
 
 Neuspešnu ispravku doživeo je svaki ispitanik, ali najčešće povremeno: ovaj
-odgovor izabralo je više od polovine ispitanika. Svi odgovori skoncentrisani su
+odgovor izabralo je više od polovine ispitanika. Svi odgovori koncentrisani su
 u tri srednje vrednosti skale (M = 3,15; Mdn = 3; SD = 0,61). Ispitanici se, dakle,
 uglavnom slažu: neuspešne ispravke su uobičajen, ali ne i stalan deo rada sa
-LLM-om.
+LLM-om. Treba imati u vidu da pitanje obuhvata i ispravke koje ne reše problem
+i ispravke koje naprave novu grešku, pa ovi rezultati opisuju neuspeh ispravki
+u celini, bez razlikovanja ove dve vrste.
 
-Zadovoljstvo kvalitetom ispravki je umereno visoko. Ocenu 4 ili 5 dalo je 23
-ispitanika, odnosno 88,5\% (M = 4,00; Mdn = 4; SD = 0,63). Ipak, preovlađuje delimično zadovoljstvo, dok je potpuno
-zadovoljnih znatno manje. Ispitanici su, dakle, kvalitetom ispravki zadovoljni,
-ali najčešće samo delimično.
+Zadovoljstvo kvalitetom ispravki je umereno visoko: delimično ili potpuno
+zadovoljno je 23 ispitanika, odnosno 88,5\% (M = 4,00; Mdn = 4; SD = 0,63).
+Pri tome preovlađuje delimično zadovoljstvo, a potpuno zadovoljnih je znatno
+manje.
 
 Iskustvo sa neuspešnim ispravkama i zadovoljstvo ne isključuju se. Od 26
 ispitanika, njih 21 (80,8\%) navodi da im se neuspešne ispravke dešavaju
@@ -399,35 +398,28 @@ povremeno ili često, a da su ipak delimično ili potpuno zadovoljni
 (Tabela~\ref{tab:neuspeh-zadovoljstvo}). U tabeli se ne uočava ni da
 zadovoljstvo opada sa učestalošću neuspešnih ispravki: jedini nezadovoljan
 ispitanik nalazi se u redu „retko“, a i u redu „često“ preovlađuje delimično
-zadovoljstvo. Isto pokazuje
-i Spearmanov koeficijent korelacije, prema kome između ova dva
-odgovora nema povezanosti (\(\rho = -0{,}14\); \(p \approx 0{,}48\)). Ni
-učestalost neuspešnih ispravki ni zadovoljstvo nisu povezani sa time koliko
-često ispitanici koriste LLM za otklanjanje grešaka (\(\rho = 0{,}08\),
-odnosno \(\rho = 0{,}06\)). Moguće je da ispitanici ne očekuju da svaka
-ispravka bude tačna, pa povremene neuspehe ne smatraju razlogom za
-nezadovoljstvo. Anketa, međutim, ne sadrži pitanje o očekivanjima, pa se ovo
-tumačenje ne može proveriti.
+zadovoljstvo. U skladu sa tim je i Spearmanov koeficijent korelacije, koji je
+slab i nije statistički značajan (\(\rho = -0{,}14\); \(p \approx 0{,}48\)).
+Povezanost nije uočena ni između ovih odgovora i toga koliko često ispitanici
+koriste LLM za otklanjanje grešaka (\(\rho = 0{,}08\); \(p \approx 0{,}71\) za
+neuspešne ispravke, odnosno \(\rho = 0{,}06\); \(p \approx 0{,}77\) za
+zadovoljstvo).
 
-Ovi rezultati daju kontekst za pitanje o tome koliko često ispitanici
-proveravaju ispravku pre nego što je prihvate, koje je analizirano u odeljku o
-proveri ispravki. Pošto je neuspešnu ispravku doživeo svaki ispitanik, svi su
-imali razloga da ispravke proveravaju. Oni kojima se neuspešne ispravke
-dešavaju češće proveravaju ispravke nešto redovnije, ali je ova povezanost
-slaba i nije statistički značajna (\(\rho = 0{,}34\); \(p \approx 0{,}09\)).
+Ovi rezultati daju kontekst za odgovore o tome koliko često ispitanici
+proveravaju ispravku pre nego što je prihvate
+(Slika~\ref{fig:proveraispravki}). Oni kojima se neuspešne ispravke dešavaju
+češće proveravaju ispravke nešto redovnije, ali ova povezanost, iako umerena,
+nije statistički značajna (\(\rho = 0{,}34\); \(p \approx 0{,}09\)).
 Zato se na osnovu ovih podataka ne može tvrditi da su učestalost neuspešnih
-ispravki i učestalost provere povezane. Jedan razlog je mali broj ispitanika.
-Drugi je to što ispravke često ili uvek proverava 22 od 26 ispitanika, pa među
-njima nema dovoljno razlika na kojima bi se povezanost mogla pokazati. Sličan
+ispravki i učestalost provere povezane. Mogući razlozi su mali broj ispitanika
+i to što ispravke često ili uvek proverava 22 od 26 ispitanika, pa među
+ispitanicima nema dovoljno razlika na kojima bi se povezanost mogla pokazati. Sličan
 smer povezanosti zabeležen je i u anketi među 157 studenata softverskog
 inženjerstva: ispitanici koji su procenjivali da kod koji generiše LLM češće
 radi bez izmena ulagali su manje truda u njegovu proveru
 (\(\rho = -0{,}21\); \(p = 0{,}008\)) \cite{weerasinghe2026}. Pitanja u tom
 istraživanju postavljena su drugačije, pa njegov rezultat ne potvrđuje naš,
-ali pokazuje da se ista veza na većem uzorku može uočiti. Treba
-imati u vidu i da pitanje o neuspešnim ispravkama obuhvata i ispravke koje ne
-reše problem i ispravke koje naprave novu grešku, pa rezultati opisuju neuspeh
-ispravki u celini, bez razlikovanja ove dve vrste.
+ali pokazuje da se slična veza na većem uzorku može uočiti.
 
 \subsection{Korisnost LLM-a za razumevanje i samostalno prepoznavanje grešaka prilikom otklanjanja grešaka}
 
@@ -445,12 +437,11 @@ Na kraju drugog dela ankete ispitanici su mogli da opišu situaciju u kojoj im
 LLM nije pomogao da otklone grešku i da navedu kako su dalje postupili. Na ovo
 neobavezno otvoreno pitanje odgovorilo je 10 od 26 ispitanika (38,5\%).
 Odgovori su grupisani prema temama koje se u njima ponavljaju
-\cite{uputstvoak}, i to po dve osnove: kakav je bio neuspeh i kako je
+\cite{vujosevic-ankete}, i to po dve osnove: kakav je bio neuspeh i kako je
 ispitanik dalje postupio. Jedan odgovor može da opiše više vrsta neuspeha, ali
 je po daljem postupanju svrstan samo u jednu kategoriju, prema tome kako je
-problem na kraju rešen. Rezultat grupisanja prikazan je u
-Tabeli~\ref{tab:neuspesi-teme}, a citati odgovora navedeni su u izvornom
-obliku.
+ispitanik na kraju postupio. Rezultat grupisanja prikazan je u
+Tabeli~\ref{tab:neuspesi-teme}.
 
 \begin{table}[htbp]
 \centering
@@ -470,9 +461,9 @@ obliku.
 \quad Vrsta neuspeha nije opisana & 2 \\
 \midrule
 \multicolumn{2}{@{}l}{\textit{Dalje postupanje (svaki odgovor je u tačno jednoj kategoriji)}} \\
-\quad Samostalno rešavanje & 3 \\
-\quad Pomoć kolege & 2 \\
-\quad Nastavak rada sa LLM-om uz drugačiji pristup & 2 \\
+\quad Nastavak uz LLM na drugi način (drugačiji upit ili drugi alat) & 4 \\
+\quad Samostalno rešavanje & 2 \\
+\quad Pomoć kolege & 1 \\
 \quad Drugi izvor (tuđi kod) & 1 \\
 \quad Nije navedeno & 2 \\
 \midrule
@@ -482,44 +473,39 @@ Ukupno (dalje postupanje) & 10 \\
 \end{table}
 
 Najčešće opisan neuspeh jeste da LLM predlaže rešenja koja ne rešavaju
-problem, pri čemu ih uglavnom ponavlja. Ispitanici ovu pojavu opisuju izrazom
-„vrti se u krug“: jedan navodi da „u nekim kompleksnijim programima ume skroz
-da se zbuni i vrti se u krug predlazuci nebitne popravke“. Kao razlog neuspeha
-ispitanici navode složenost programa ili to što LLM nema potreban kontekst, na
-primer: „dešavalo se da me vrti u krug jer ne zna neki bitan kontekst“. Ređe je
-opisana pogrešna dijagnoza, a jedan ispitanik ističe problem suprotan
-očekivanom: „Vise mi se desilo obrnuto, da pronalazi ’greške’ u kodu koji nema
-grešku.“ Neuspesi su opisani i u specifičnim oblastima, kao što su formalni
-dokazi u alatu Isabelle i povezivanje biblioteka u C++ projektu.
+problem, pri čemu ih uglavnom ponavlja. Neki ispitanici ovu pojavu opisuju kao
+vrtenje u krug: LLM nudi nove izmene koda, ali one ne menjaju rezultat ili
+nisu bitne za grešku. Kao razlog neuspeha neki ispitanici navode složenost
+programa ili to što LLM nema potreban kontekst. Ređe je opisana pogrešna
+dijagnoza, a jedan ispitanik ističe suprotan problem: LLM mu je češće
+pronalazio greške u kodu koji je bio ispravan. Neuspesi su opisani i u
+specifičnim oblastima, kao što su formalni dokazi u alatu Isabelle i
+povezivanje biblioteka u C++ projektu.
 
-Kada LLM nije pomogao, ispitanici su problem najčešće rešavali bez njega. Od
-osam odgovora koji navode dalji postupak, u pet je problem rešen bez LLM-a:
-samostalno, uz pomoć kolege ili pronalaženjem tuđeg koda za isti problem.
-Jedan ispitanik navodi da je posle neuspešnog pokušaja da LLM-u objasni grešku
-„3 sata piljio u svoj kod i shvatio“. U preostala tri odgovora ispitanici su
-nastavili da koriste LLM, ali na drugačiji način: drugačije su formulisali
-problem, zajedno sa modelom tražili moguće uzroke ili je kolega isti problem
-rešio drugim alatom zasnovanim na LLM-u. Jedan odgovor pokazuje da LLM može
-ponovo postati koristan kada se problem razloži: ispitanik je dokaz najpre
-uradio na papiru, a zatim, kada bi naišao na problem, „ai je znao kako može da
-pomogne“. Ton odgovora je pretežno neutralan i opisan: ispitanici navode šta
-se dogodilo i kako su postupili, a nijedan odgovor ne odbacuje LLM kao alat.
+Od osam odgovora koji navode dalji postupak, u četiri je ispitanik dalje
+postupao bez LLM-a: samostalno, uz pomoć kolege ili pronalaženjem tuđeg koda
+za isti problem. Jedan ispitanik navodi da je, pošto LLM ni posle njegovog
+objašnjenja nije pronašao pravu grešku, sam satima pregledao kod dok je nije
+pronašao. U preostala četiri odgovora ispitanici su nastavili uz LLM, ali na
+drugačiji način: drugačije su formulisali problem, zajedno sa modelom tražili
+moguće uzroke ili dokaz najpre uradili na papiru, a u jednom slučaju kolega je
+isti problem rešio drugim alatom zasnovanim na LLM-u. Ispitanik koji je dokaz
+radio na papiru navodi da mu je LLM posle toga mogao da pomogne kada bi naišao
+na problem. Nijedan odgovor ne odbacuje LLM kao alat.
 
 Ovi odgovori pokazuju kakve situacije stoje iza neuspešnih ispravki opisanih u
-odeljku~\ref{subsec:neuspeh-zadovoljstvo}: LLM najčešće ne uspeva kada je
-problem složen ili mu nedostaje kontekst, a tada često ponavlja slične
-predloge. Iako su svi ispitanici naveli da su bar retko dobili neuspešnu
-ispravku, svoju situaciju opisalo je samo njih deset, jer pitanje nije bilo
-obavezno. Zato se iz ovih odgovora vidi kakvi neuspesi postoje i kako su
-ispitanici postupali, ali ne i koliko su oni česti. Na primer, broj odgovora u
-kojima se LLM vrti u krug ne pokazuje koliko je ispitanika imalo takvo
-iskustvo, jer ostali ispitanici svoje situacije nisu opisali.
+odeljku~\ref{subsec:neuspeh-zadovoljstvo}. Pošto pitanje nije bilo obavezno,
+svoju situaciju opisalo je samo deset ispitanika, pa se iz odgovora vidi kakvi
+neuspesi postoje i kako su ispitanici postupali, ali ne i koliko su česti. Na
+primer, broj odgovora u kojima LLM ponavlja ista rešenja ne pokazuje koliko je
+ispitanika imalo takvo iskustvo, jer ostali ispitanici svoje situacije nisu
+opisali.
 
 \section{Zaključak}
 \label{sec:zakljucak}
 
 Rad je na osnovu ankete sa 30 ispitanika ispitanika ustanovio da studenti u Srbiji većinski koriste LLM-ove u svrhe otklanjanja grešaka, da im je u tome najkorisniji za aspekte --- i ---, i da najčešće proveravaju ispravke koje im oni nude pre implementacije, uglavnom ličnim ili praktičnim proverama.
-Ustanovljeno je da pomažu samostalnom razumevanju, i da je 
+Ustanovljeno je da pomažu samostalnom razumevanju, i da 
 
 \clearpage
 \phantomsection
