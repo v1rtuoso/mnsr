@@ -282,15 +282,49 @@ U radu Haka i saradnika \cite{Hak}, pronađeno je da rad na problemima sa kojima
 \label{fig:Hak}
 \end{figure}
 
+\subsection{ffffffffffffffffffff}
+\textbf{Koliko često koristite LLM za svaku od sledećih aktivnosti?}
+
+Ispitanici su zamoljeni da procene koliko često koriste velike jezičke modele (LLM) za različite aktivnosti povezane sa otklanjanjem grešaka u programskom kodu. Učestalost korišćenja procenjivali su na skali od 1 do 5, gde je ocena 1 označavala da nikada ne koriste LLM za određenu aktivnost, dok je ocena 5 označavala da ga uvek koriste. Rezultati se mogu videti na slici \ref{fig:koliko}.
 
 
-\textbf{Provera ispravki koje predlaže LLM. \ref{fig:proveraispravki}}
-Rezultati pokazuju da čak 84,6\% ispitanika često ili uvek proverava ispravke koje predloži LLM. To ukazuje na to da studenti, uprkos oslanjanju na LLM prilikom otklanjanja grešaka, ne prihvataju njegove predloge bez provere. Iz ovoga možemo zaključiti da su studenti svesni mogućnosti da LLM generiše netačna ili neadekvatna rešenja.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=1\linewidth]{koliko.png}
+\caption{Koliko često koristite LLM za svaku od sledećih aktivnosti?}
+\label{fig:koliko}
+\end{figure}
+
+\textbf{Tumačenje poruke o grešci:}
+Najveći broj studenata, njih 11, ocenio je učestalost korišćenja LLM-a za tumačenje poruke o grešci ocenom 4. Ocenu 2 dalo je 5 studenata, ocenu 3 njih 4, dok su ocenu 5 dala 4 studenta. Najmanji broj studenata, njih 2, odabrao je ocenu 1.Na osnovu ovih rezultata može se primetiti da većina studenata je dala ocenu 4 ili 5 (57,7\%), odnosno koristi LLM relativno često za tumačenje poruka o grešci. Mali broj studenata naveo je da LLM nikada ne koristi u ovu svrhu.
+
+\textbf{Pronalaženje uzroka greške:} Najčešće odabrana ocena bila je 4, koju je dalo 10 studenata. Ocenu 3 odabralo je 7 studenata, ocenu 2 odabralo je 6 studenata, dok je ocenu 5 odabralo 3 studenta. Nijedan student nije odabrao ocenu 1. 50\% studenata često koristi LLM za pronalaženje uzroka greške, tj.  ovoj aktivnosti je dodelilo ocenu 4 ili 5. Nijedan student nije naveo da nikada ne koristi LLM u ovu svrhu, što ukazuje da za ovu aktivnost svi ispitanici koriste LLM u određenoj meri.
+
+\textbf{Predlog ispravke koda:} Najveći broj studenata, njih 10, ocenio je učestalost korišćenja LLM-a za predlaganje ispravke koda ocenom 3. Ocenu 4 dalo je 7 studenata, ocenu 2 njih 6, dok su ocenu 5 odabrala 2 studenta. Samo jedan student odabrao je ocenu 1. 34,6\% studenata dodelilo je ovoj aktivnosti ocenu 4 ili 5, dok je najveći deo ispitanika odabrao srednju ocenu 3. Ovakva raspodela ukazuje na to da studenti koriste LLM za predlaganje ispravki, ali ne u tolikoj meri koliko za neke druge aktivnosti.
+
+\textbf{Objašnjenje načina funkcionisanja predložene ispravke:} Najčešće odabrana ocena bila je 4, koju je dalo 8 studenata. Ocenu 3 odabralo je 6 studenata, dok su ocene 2 i 5 dobile po 5 odgovora. Ocenu 1 odabrala su 2 studenta. Ukupno 50\% studenata ocenilo je učestalost korišćenja LLM-a za objašnjenje predložene ispravke ocenom 4 ili 5. Za ovu aktivnost prisutna je i značajna zastupljenost srednjih i nižih ocena.
+
+\textbf{Pisanje testa kojim se proverava ispravka:} Najveći broj studenata, njih 10, odabrao je ocenu 2. Ocenu 1 odabralo je 7 studenata, ocenu 5 njih 5, a ocenu 3 njih 4. Nijedan student nije odabrao ocenu 4. Samo 19,2\% studenata dodelilo je ovoj aktivnosti ocenu 4 ili 5, dok je 65,4\% odabralo jednu od najnižih ocena (1 ili 2). Ovi ukazuje da studenti znatno ređe koriste LLM za pisanje testova kojima proveravaju ispravnost predložene ispravke u poređenju sa ostalim posmatranim aktivnostima. \newline
+
+\textbf{U kom delu otklanjanja grešaka Vam je LLM najkorisniji?}
+
+Ispitanici su zatim zamoljeni da izdvoje aktivnost u procesu otklanjanja grešaka za koju im je LLM najkorisniji. Ponuđeni odgovori obuhvatali su tumačenje poruke o grešci, pronalaženje uzroka greške, predlog ispravke koda, objašnjenje načina funkcionisanja predložene ispravke i proveru ispravnosti rešenja. Ispitanici su takođe imali mogućnost da navedu neki drugi odgovor.
+
+Najveći broj studenata, njih 12 (46,2\%), naveo je da im je LLM najkorisniji za pronalaženje uzroka greške. Sledeći najčešći odgovor bilo je tumačenje poruke o grešci, koje je odabralo 8 studenata (30,8\%). Predlog ispravke koda izdvojilo je 5 studenata (19,2\%), dok je samo jedan student (3,8\%) naveo objašnjenje načina funkcionisanja predložene ispravke.
+Nijedan student nije izdvojio proveru ispravnosti rešenja kao aktivnost u kojoj mu je LLM najkorisniji, niti je naveden neki drugi odgovor.
+
+Može se primetiti da su najčešće odabrane opcije pronalaženje uzroka greške i tumačenje poruke o grešci. Ove dve aktivnosti zajedno je izdvojilo 20 od 26 studenata, odnosno 77\% ispitanika. Ovde vidimo sličnost sa odgovorima na prethodno pitanje koliko često koriste LLM za različite aktivnosti, gde te dve aktivnosti imaju najveći procenat ocena od 3 do 5..
+
+Sa druge strane, manji broj studenata smatra da je LLM najkorisniji za predlaganje konkretne ispravke koda (19,2\%), dok je objašnjenje načina funkcionisanja predložene ispravke izdvojio samo jedan student (3,8\%). Nijedan student nije odabrao proveru ispravnosti rešenja. Ovakva raspodela može ukazivati na to da studenti LLM više posmatraju kao alat za pomoć u razumevanju i analizi grešaka, a manje kao alat za proveru i validaciju rešenja.
+\newline
+
+\textbf{Provera ispravki koje predlaže LLM.} 
+Rezultati koji se mogu videti na slici \ref{fig:proveraispravki} pokazuju da čak 84,6\% ispitanika često ili uvek proverava ispravke koje predloži LLM. To ukazuje na to da studenti, uprkos oslanjanju na LLM prilikom otklanjanja grešaka, ne prihvataju njegove predloge bez provere. Iz ovoga možemo zaključiti da su studenti svesni mogućnosti da LLM generiše netačna ili neadekvatna rešenja.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=.6\linewidth]{proveraispravki.png}
-\caption{}
+\caption{Koliko često proverite ispravku koju predloži LLM pre nego što je prihvatite?}
 \label{fig:proveraispravki}
 \end{figure}
 
@@ -395,6 +429,15 @@ imati u vidu i da pitanje o neuspešnim ispravkama obuhvata i ispravke koje ne
 reše problem i ispravke koje naprave novu grešku, pa rezultati opisuju neuspeh
 ispravki u celini, bez razlikovanja ove dve vrste.
 
+\subsection{Korisnost LLM-a za razumevanje i samostalno prepoznavanje grešaka prilikom otklanjanja grešaka}
+
+Upitanicu su bili pitani da na linearnoj skali, ocenom od 1 do 5, ocene koliko im objašnjenja LLM-a pomažu u sledećim aspektima: razumevanje uzroka greške, razumevanje načina ispravljanja greške i samostalno prepoznavanje sličnih grešaka u budućnosti. Rezultati pokazuju da objašnjenja LLM-a najviše pomažu studentima u razumevanju uzroka greške, gde je 80,7\% ispitanika ocenilo ovaj aspekt ocenom 4 ili 5. Nešto slabije rezultate ima razumevanje načina ispravljanja greške, gde je 57,7\% ispitanika dalo ocenu 4 ili 5. Najmanje izražen uticaj primećuje se kod samostalnog prepoznavanja sličnih grešaka u budućnosti, gde je takvu ocenu dalo 46,2\% ispitanika. Iz ovoga možemo zaključiti da LLM studentima prvenstveno pomaže da razumeju zašto je do greške došlo, dok je njegov doprinos razvoju sposobnosti samostalnog prepoznavanja sličnih grešaka nešto manje izražen.
+
+\subsection{Korišćenje LLM-a za pronalaženje grešaka u tuđem kodu}
+
+Rezultati pokazuju da studenti ne koriste LLM u velikoj meri za pronalaženje grešaka u tuđem programskom kodu. Sam o 26,9\% ispitanika navelo je da ga koristi često ili uvek, dok 23,1\% to radi povremeno. 26,9\% ispitanika navelo da uopšte nije imalo priliku da proverava tuđi kod. Ovo može ukazivati na to da studenti LLM prvenstveno koriste kao pomoć pri otklanjanju grešaka u sopstvenom kodu, dok je njegova primena u analizi i razumevanju tuđeg koda manje zastupljena.
+
+
 \subsection{Situacije u kojima LLM nije pomogao}
 \label{subsec:neuspesi-opisi}
 
@@ -475,7 +518,8 @@ iskustvo, jer ostali ispitanici svoje situacije nisu opisali.
 \section{Zaključak}
 \label{sec:zakljucak}
 
-Ovde unesite zaključak svog rada.
+Rad je na osnovu ankete sa 30 ispitanika ispitanika ustanovio da studenti u Srbiji većinski koriste LLM-ove u svrhe otklanjanja grešaka, da im je u tome najkorisniji za aspekte --- i ---, i da najčešće proveravaju ispravke koje im oni nude pre implementacije, uglavnom ličnim ili praktičnim proverama.
+Ustanovljeno je da pomažu samostalnom razumevanju, i da je 
 
 \clearpage
 \phantomsection
