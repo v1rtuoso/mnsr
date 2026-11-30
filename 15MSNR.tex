@@ -117,15 +117,14 @@
 % Kao podnaslov rada navedite osnovno pitanje na koje rad odgovara.
 \newcommand{\naslovRada}{Korišćenje velikih jezičkih modela za ispravku grešaka u programskom kodu od strane studenata}
 \newcommand{\podnaslovRada}{Kako studenti koriste LLM za otklanjanje grešaka u programskom kodu?}
-\newcommand{\prviAutor}{Matija Đođević}
-\newcommand{\drugiAutor}{Filip Nedeljković}
-\newcommand{\treciAutor}{Lazar Rajčić}
-\newcommand{\cetvrtiAutor}{Đorđe Mutavdžić}
+\newcommand{\prviAutor}{Matija Đođević, 1090/2026}
+\newcommand{\drugiAutor}{Filip Nedeljković, 1082/2026}
+\newcommand{\treciAutor}{Lazar Rajčić, 50/2022}
+\newcommand{\cetvrtiAutor}{Đorđe Mutavdžić, 1143/2026}
 \newcommand{\prviKontakt}{mi261090@alas.matf.bg.ac.rs}
 \newcommand{\drugiKontakt}{mi261082@alas.matf.bg.ac.rs}
 \newcommand{\treciKontakt}{mi22050@alas.matf.bg.ac.rs}
 \newcommand{\cetvrtiKontakt}{mi261143@alas.matf.bg.ac.rs}
-
 \begin{document}
 \color{mastilo}
 \thispagestyle{empty}
@@ -156,84 +155,81 @@ Ovo je \textbf{obavezan šablon za pisanje seminarskog rada}. Sadrži osnovna up
 \section{Uvod}
 \label{sec:uvod}
 
-Preuzmite izvorni \texttt{.tex} i \texttt{.bib} fajl i sliku priloženu uz ovaj PDF. Uputstva i primere zamenite tekstom svog rada. U uvodu unesite temu i cilj svog rada.
+Od kako su alati zasnovani na velikim jezičkim modelima (eng. large language models, LLM) postali široko rasprostranjeni, njihov uticaj na polje programiranja je izuzetno bio velik, pa se prirodno postavljaju pitanja o obimu i vrsti njihovog uticaja na njegove pojedinačne aspekte. Jedan od izuzetno bitnih aspekata programiranja je upravo otklanjanje grešaka kada se na njih naiđe. Naime, greške u kodu su istorijski znane da dovode do mnogih problema, kako sigurnosnih, tako i finansijskih \cite{camridgeBillions}, što ukazuje na veliki broj prilika da se ova tehnologija, koju sve veći broj programera koristi, koristi i u svrhu njihovog suzbijanja.
+\newline
+Već su napravljeni mnogi istraživački radovi na slične teme. U anketi Sergeyuk i saradnika \cite{Sergeyuk} urađenoj sa 481 ispitanikom za primer, možemo videti da svega 24.7\% ispitanika nije koristilo veštačku inteligenciju u korist pisanja testova, dok je solidno više ispitanika, čak 34.5\%, odbilo korišćenje istih asistenata u svrhe trijažiranja bagova (eng. bug triaging). Bez ulaženja u razloge za tu razliku, jasno je i oljni izvodalje da u oba aspekta koji su ključni delovi otklanjanja grešaka u kodu postoji određena većina koja koristi LLM alate za njihovu izradu, što daje motivaciju za ovaj rad.
+\newline
+Kako bismo saznali više o načinu na koji se studenti u Srbiji, uglavnom sa Matematičkog fakulteta, odnose prema korišćenju LLM-ova u svrhe uklanjnja grešaka iz koda, osmislili smo i održali anketu pa zatim analizirali njene rezultate.
+\newline
+Rad je napisan prema uputstvima za akademsko pisanje \cite{uputstvoak}, a rezultati potiču isključivo iz naše ankete; spoljni izvori korišćeni su za pregled prethodnih istraživanja i metodologiju. 
 
-Pri pisanju koristite sledeća uputstva:
+
+
+\section{Metodologija}
+\label{sec:Metodologija}
+\subsection{Cilj}
+\textbf{Glavni cilj ovog istraživačkog rada jeste da ogovorimo na naredna pitanja:}
+
 \begin{itemize}
-\item \href{https://www.itkomunikacija.matf.bg.ac.rs/msnr/2026/akademsko_pisanje_tekst.pdf}{\textbf{Akademsko pisanje}};
-\item \href{https://docs.google.com/document/d/1m1VWKuZxx7jRzDIV5wMwXQeg2G9MuuLhBJAQMHsxakU/edit?usp=sharing}{\textbf{Kako napraviti i tumačiti anketu? — uputstvo}};
-\item \href{https://www.itkomunikacija.matf.bg.ac.rs/msnr/2026/anketa.pdf}{\textbf{Kako napraviti i tumačiti anketu? — slajdovi (PDF)}}.
+\item
+IP1. Da li studenti koriste LLM za tumačenje grešaka, pronalaženje uzroka ili predlaganje ispravki?
+\item
+IP2. U kom delu procesa otklanjanja grešaka im je LLM najkorisniji?
+\item 
+IP3. Da li studenti proveravaju predložene ispravke i kako to rade?
+\item 
+IP4. Da li objašnjenja LLM-a pomažu studentima da samostalno prepoznaju slične greške?
+\item 
+IP5. Šta sprečava studente bez iskustva da isprobaju LLM za otklanjanje grešaka?
+\item 
+IP6. Koliko bi im ova pomoć delovala korisno i da li bi želeli da je isprobaju?
 \end{itemize}
 
-Rad se predaje \textbf{isključivo preko veb forme}, a ne mejlom. Link na formu objavljuje se na \href{https://www.itkomunikacija.matf.bg.ac.rs/MetodologijaStrucnogINaucnogRada.html}{stranici kursa}. Ime datoteke treba da sadrži broj teme, temu i prezimena članova grupe, prema preciznom uputstvu u formi.
+\subsection{Upitnik}
+Upitnik je osmišljen na osnovu preporuka iz materijala kursa (LINK). Sproveden je kao online formular, čiji se kompletni rezultati dostupni na (link).
+Formular je sadržao 19 pitanja, dva od kojih su zasebno ocenjivala po 5 stavki, ali nisu sva pitanja bila dostupna svim ispitanicima.
+Pitanja su bila podeljena u 4 sekcije koje odgovaraju na određena istraživačka pitanja:
+\begin{itemize}
+\item 
+1. Demografska pitanja - daju nam odgovor na IP1 i generalne informacije o demografiji naših ispitanika
+\item 
+2. Pitanja vezana za način korišćenja LLM-a - daju nam odgovore na IP2-3
+\item 
+3. Pitanja vezana za efikasnost LLM-ova i lične sposobnosti - daju nam odgovor na IP4
+\item 
+4. Pitanja za ispitanike koji ne koriste LLM-ove - daju nam odgovor na IP5-6
+\end{itemize}
+\subsection{Uzorak}
+Anketa je bila otvorena od 20. do 30. novembra 2026. godine, i za to vreme je prikupila 30 odgovora. Anketu su popunjavali studenti koji su dobrovoljno prihvatili poziv bez ikakve nadoknade, pa uzorak nije slučajan i rezultati ne opisuju sve studente.
 
-Predajte PDF i sve izvore potrebne za njegovo ponovno generisanje: \texttt{.tex}, \texttt{.bib} i korišćene slike. \textbf{Pomoćni fajlovi se ne predaju}: \texttt{.log}, \texttt{.out}, \texttt{.blg}, \texttt{.toc}, \texttt{.aux} i slični.
 
-\section{Obim i obavezni elementi rada}
-\label{sec:zahtevi}
+\section{Rezultati}
+\label{sec:citiranje} 
 
-\textbf{Seminarski rad treba da ima od 8 do 10 strana, ne računajući dodatak.} Svako prekoračenje ili potkoračenje obima kažnjava se smanjenjem broja poena. Dodatak može sadržati dopunske slike, tabele, podatke, upitnik, programski kôd ili druge priloge. Glavni tekst rada mora biti razumljiv bez čitanja dodatka.
+\subsection{Reakcije na pronalaženje grešaka u kodu}
 
-Rad mora da sadrži najmanje \textbf{jednu sliku}, najmanje \textbf{jednu tabelu} i najmanje \textbf{sedam referenci}. Najmanje jedna slika i jedna tabela treba da budu originalne i da predstavljaju podatke koje ste sami osmislili da prikažete u radu. Među referencama moraju biti bar jedna \textbf{knjiga}, bar jedan \textbf{naučni članak iz časopisa} i bar jedna odgovarajuća \textbf{veb adresa}.
+Pitanja u ovoj sekciji su namenjena da testiramo načine reagovanja studenata na pojavu greške u kodu, kao i količinu vremena koju oni samostalno posvete rešavanju problema pre okretanja LLM-ovima.
+\newline
+\begin{itemize}
+\item
+\textbf{Kada primetite da vaš program ima grešku ili daje pogrešan rezultat, šta najčešće prvo uradite?} \newline
+Rezultati ukazuju na relativno manji procenat ljudi koji će se odmah obratiti LLM-u, ali vredi pomenuti da je veliki udeo u tome ima većina koja preferira da samostalno analizira kod (53.8\%). Ukoliko posmatramo samo one kandidate koji će se odmah obratiti drugim izvorima, primećujemo da LLM-ovi duplo češće bivaju odabrani u odnosu na alternativne izvore, reprezentovanih sa 30.8\% naspram 15.4\% totalnih odgovora.
+\item
+\textbf{Koliko dugo u proseku pokušavate samostalno da otklonite grešku pre nego što zatražite pomoć od LLM-a?} \newline
+Rezultati ukazuju da bi se trećina (34.6\%) ispitanika u prvih 5 minuta obratila LLM-u za pomoć pri otklanjanju greške, dok će taj broj porasti na preko tri četvrtine (76.9\%) do 15-og minuta.\newline
+Upareno s prethodnim pitanjem, možemo posmatrati individualne odgovore kako bismo saznali više o vezama među podacima.\newline
+Na primer, korisnici koji su izjasnili da im je prva opcija debager ili analogni alat su izjasnili da im treba 5-30 minuta da se obrate LLM-u za podršku, dok je pola ispitanika koji su pretraživali kroz internet ili dokumentaciju bili voljni da čekaju više od 30 minuta pre obraćanja LLM-u. Mora biti prihvaćeno doduše da bi zasnivanje bilo kakvih zaključaka o korelaciji među ovim odgovorima na ovako malom broju ispitanika koji su se za njih izjasnili (3 za debagere i 4 za internet i dokumentaciju) bilo brzopleto i ne verodostojno.
+\newline
+U radu Haka i saradnika \cite{Hak}, pronađeno je da rad na problemima sa kojima studenti nisu već upoznati, ili pitanjima otvorenog tipa smanjuje vreme do prvog korišćenja LLM-a, kao i šansu njegovog korišćenja. Iako su njihovi zaključci bili zasnovani na rešavanju opštih programerskih problema, vredi držati na umu mogućnost ove veze i pri problemu otklanjanja grešaka u kodu, pa i toga da rezultati koje smo dobili u solidnoj meri mogu zavisiti od vrste koda na kojima ispitanici često rade, i njihom razumevanju istih.
 
-Na kraju rada obavezno popunite izjavu o korišćenju alata zasnovanih na veštačkoj inteligenciji. Kao potpise navedite imena i prezimena svih autora.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.6\linewidth]{Hak.png}
+\caption{Rezultati vremena pre korišćenja LLM-a u radu Haka i saradnika \cite{Hak}. Activity 1 predstavlja jednostavan i poznat zadatak, Activity 2 nepoznat, a Activity 3 zadatak otvorenog tipa}
+\label{fig:Hak}
+\end{figure}
 
-\textbf{Kao podnaslov rada navedite osnovno pitanje na koje rad odgovara.} Postavite ga neposredno ispod naslova rada.
-
-Broj naslova i podnaslova prilagodite temi. Obavezni su \textbf{Uvod i Zaključak}. Primer naslova i podnaslova za popunjavanje dat je u odeljku~\ref{sec:razrada}.
-
-Rad možete pisati i ćirilicom. U tom slučaju u preambuli promenite opciju \texttt{serbian} u \texttt{serbianc} i koristite odgovarajuće ćiriličke nazive. Tekst sačuvajte u \textbf{UTF-8} kodiranju i srpska slova unosite neposredno: č, ć, š, ž i đ. U običnom tekstu ne koristite stare zapise kao što su \verb|\v{s}|, \verb|\v{c}| i \verb|\'c|.
-
-% Za lokalni rad sa cirilicom obezbedite odgovarajuce fontove i jezicke pakete.
-% Linux paketi navedeni u izvornom uputstvu:
-% texlive-fonts-extra, texlive-latex-extra,
-% texlive-lang-cyrillic, texlive-lang-other.
-% Na Overleaf-u nije potrebna lokalna instalacija ovih paketa.
-
-\section{Termini, citiranje i literatura}
-\label{sec:citiranje}
-
-Na mestima na kojima koristite informacije iz izvora jasno navedite odakle one potiču. Uz svaki novouvedeni stručni termin u zagradi navedite odgovarajući engleski naziv. Slede tri primera uvođenja termina i citiranja.
-
-\begin{primer}
-Problem zaustavljanja (eng.~\emph{halting problem}) je neodlučiv~\cite{turing1937}.
-\end{primer}
-
-\begin{primer}
-Za prevođenje programa napisanih u programskom jeziku C može se koristiti GCC kompajler~\cite{gcc}.
-\end{primer}
-
-\begin{primer}
-Da bi se ispitivala ispravnost softvera, najpre je potrebno precizno definisati njegovo ponašanje~\cite{laski2009software}.
-\end{primer}
-
-Reference iz ovih primera nalaze se u datoteci \texttt{seminarski.bib}. U svom radu ih zamenite relevantnim izvorima i dopunite spisak do zahtevanog broja. Naredba \verb|\cite{gcc}| poziva zapis sa ključem \texttt{gcc}. Stil \texttt{plain} daje numeričke oznake i uređuje spisak po autorima.
-
-\subsection{Generisanje PDF-a i literature}
-
-\textbf{Ako koristite Overleaf}, dovoljno je da izaberete \texttt{Recompile}. Overleaf automatski pokreće BibTeX i potrebna ponovljena LaTeX prevođenja, pa ne morate ručno da određujete njihov redosled i broj ponavljanja.
-
-Za lokalno prevođenje koristite sledeći postupak:
-\begin{lstlisting}[language={},numbers=none]
-pdflatex seminarski.tex
-bibtex seminarski
-pdflatex seminarski.tex
-pdflatex seminarski.tex
-\end{lstlisting}
-
-Prvi prolaz pravi \texttt{.aux} fajl. BibTeX iz njega i bibliografskih zapisa priprema \texttt{.bbl}, a dva naredna LaTeX prolaza usklađuju reference i brojeve. Posle dodavanja novih referenci ponovite postupak da u tekstu ne bi ostali znaci pitanja.
-
-\section{Matematički zapisi}
-\label{sec:formule}
-
-Matematički zapis unutar reda stavlja se između \verb|\(| i \verb|\)|, na primer \(x_1,\ldots,x_n\). Za izdvojenu numerisanu formulu koristite okruženje \texttt{equation}:
-
-\begin{equation}
-\bar{x}=\frac{1}{n}\sum_{i=1}^{n}x_i.
-\label{eq:sredina}
-\end{equation}
-
-U formuli~\eqref{eq:sredina}, \(n\geq1\) je broj merenja, \(x_i\) vrednost \(i\)-tog merenja, a \(\bar{x}\) aritmetička sredina. Oznaka formule zadaje se naredbom \verb|\label{eq:sredina}|, a poziv na nju naredbom \verb|\eqref{eq:sredina}|.
+\end{itemize}
 
 \section{Slike, tabele i dijagrami}
 \label{sec:prikazi}
@@ -343,8 +339,35 @@ Ovde unesite zaključak svog rada.
 \clearpage
 \phantomsection
 \addcontentsline{toc}{section}{Literatura}
-\bibliographystyle{plain}
-\bibliography{seminarski}
+%  \bibliographystyle{plain}
+%  \bibliography{seminarski}
+
+\begin{thebibliography}{99}
+
+\bibitem{camridgeBillions}
+Cambridge Judge Business School. 2013.
+\textit{Research by Cambridge MBAs for Tech Firm Undo Finds Software Bugs Cost the Industry \$316 Billion a Year.}
+Dostupno na: \url{https://www.jbs.cam.ac.uk/2013/research-by-cambridge-mbas-for-tech-firm-undo-finds-software-bugs-cost-the-industry-316-billion-a-year/}.
+
+\bibitem{Sergeyuk}
+Agnia Sergeyuka, Yaroslav Golubeva, Timofey Bryksinb, Iftekhar Ahmed
+\textit{Using AI-Based Coding Assistants in Practice:
+State of Affairs, Perceptions, and Ways Forward}.
+Dostupno na: \url{https://arxiv.org/pdf/2406.07765v2}.
+
+\bibitem{uputstvoak}
+Milena Vujošević Janičić.
+\textit{Kako napraviti i tumačiti anketu? Materijal za kurs Metodologija stručnog i naučnog rada}.
+Dostupno na: \url{https://www.itkomunikacija.matf.bg.ac.rs/msnr/2026/akademsko_pisanje_tekst.pdf}.
+
+\bibitem{Hak}
+Jade Hak, Nathaniel Lam Johnson, Matin Amoozadeh, Amin Alipour, Souti Chattopadhyay
+\textit{Observing Without Doing: Pseudo-Apprenticeship Patterns in
+Student LLM Use}.
+Dostupno na: \url{https://arxiv.org/pdf/2510.04986}.
+
+\end{thebibliography}
+
 
 \appendix
 \section{Dodatni materijal}
