@@ -437,7 +437,7 @@ Na kraju drugog dela ankete ispitanici su mogli da opišu situaciju u kojoj im
 LLM nije pomogao da otklone grešku i da navedu kako su dalje postupili. Na ovo
 neobavezno otvoreno pitanje odgovorilo je 10 od 26 ispitanika (38,5\%).
 Odgovori su grupisani prema temama koje se u njima ponavljaju
-\cite{vujosevic-ankete}, i to po dve osnove: kakav je bio neuspeh i kako je
+\cite{uputstvoak}, i to po dve osnove: kakav je bio neuspeh i kako je
 ispitanik dalje postupio. Jedan odgovor može da opiše više vrsta neuspeha, ali
 je po daljem postupanju svrstan samo u jednu kategoriju, prema tome kako je
 ispitanik na kraju postupio. Rezultat grupisanja prikazan je u
@@ -501,11 +501,68 @@ primer, broj odgovora u kojima LLM ponavlja ista rešenja ne pokazuje koliko je
 ispitanika imalo takvo iskustvo, jer ostali ispitanici svoje situacije nisu
 opisali.
 
+\subsection{Razlozi nekorišćenja LLM-ova}
+
+Na početno pitanje „Koliko često koristite LLM za otklanjanje grešaka u programskom kodu?“ odgovor „nikada“ dalo je 4 od ukupno 30 studenata (13,3\%). Za ovu grupu ispitanika bila su predviđena dodatna pitanja, različita od pitanja postavljenih ostalim studentima. Cilj je bio da se utvrde razlozi zbog kojih ne koriste LLM-ove, njihova očekivanja u pogledu korisnosti ovih alata, kao i spremnost da ih isprobaju u budućnosti.\newline
+
+\textbf{Koji su razlozi zbog kojih do sada niste koristili LLM kada naiđete na grešku u kodu?}
+
+Ispitanici su mogli da odaberu više ponuđenih odgovora, kao i da navedu sopstveni razlog. Ponuđene opcije obuhvatale su nedostatak potrebe za korišćenjem LLM-a, nedovoljnu informisanost o njegovim mogućnostima, poteškoće u formulisanju upita, zabrinutost zbog netačnosti predloga, sklonost ka samostalnom pronalaženju grešaka, bojazan da bi korišćenje LLM-a umanjilo mogućnost učenja, zabranu korišćenja ovih alata na predmetima, kao i nespremnost da dele svoj programski kod sa takvim alatima.
+
+Sva četiri studenta navela su da radije samostalno traže grešku. Troje od četvoro ispitanika smatra da bi korišćenjem LLM-a manje naučili, dok su po dva studenta navela da nisu imala potrebu za korišćenjem ovih alata, odnosno da ne žele da dele svoj programski kod sa LLM-ovima. Jedan student izrazio je zabrinutost da bi predlog koji LLM ponudi mogao biti netačan.
+Preostale ponuđene odgovore nije odabrao nijedan ispitanik.\newline
+
+\textbf{Da li biste želeli da isprobate LLM kada sledeći put naiđete na grešku u kodu?}
+
+Ispitanici su upitani da li bi želeli da isprobaju LLM prilikom narednog susreta sa greškom u programskom kodu. Ponuđeni odgovori bili su „da“, „ne“ i „nisam siguran/na“.
+
+Sva četiri ispitanika odgovorila su negativno, odnosno nijedan od njih nije izrazio spremnost da isproba LLM prilikom narednog otklanjanja greške.\newline
+
+\textbf{Koliko očekujete da bi Vam LLM bio koristan u svakoj od sledećih aktivnosti?}
+
+Ispitanici su zamoljeni da procene očekivanu korisnost LLM-ova za različite aktivnosti povezane sa otklanjanjem grešaka. Procenu su davali na skali od 1 do 5, gde je ocena 1 označavala da LLM ne bi bio nimalo koristan, dok je ocena 5 označavala da bi bio izuzetno koristan.
+
+Aktivnosti za koje je procenjivana očekivana korisnost bile su iste kao one za koje su studenti koji koriste LLM prethodno ocenjivali učestalost korišćenja. Na taj način omogućeno je poređenje očekivanja studenata koji ne koriste ove alate sa iskustvima studenata koji ih već koriste. Rezultati su prikazani na slici \ref{fig:ocekivanja}.
+
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.6\linewidth]{ocekivanja.png}
+\caption{Koliko očekujete da bi Vam LLM bio koristan u svakoj od sledećih aktivnosti?}
+\label{fig:ocekivanja}
+\end{figure}
+
+Dva od četiri ispitanika ocenila su sve aktivnosti najnižom ocenom, odnosno ocenom 1. Jedan student je svim aktivnostima dodelio ocenu 2, dok je preostali student dao više ocene u poređenju sa ostalim ispitanicima.\newline
+
+\textbf{Šta bi Vas podstaklo da isprobate LLM za otklanjanje grešaka?}
+
+Na kraju upitnika postavljeno je neobavezno pitanje otvorenog tipa, kojim su ispitanici pozvani da navedu šta bi ih podstaklo da u budućnosti isprobaju LLM za otklanjanje grešaka. Na ovo pitanje odgovorila su 3 od ukupno 4 studenta.
+Njihovi odgovori bili su:
+
+„Kada ne bi bio ilegalno treniran, jako loš, uništavao prirodu i mozak svojim korisnicima.“
+„Ako budem naišao na neki baš težak problem vezan sa nečim sa čim nemam iskustva, možda ću isprobam.“
+„Kada bi umeo da piše program u stilu kako sam ga ja do sada pisala.“
+
+
+\subsection{Analiza odgovora studenata koji ne koriste LLM-ove}
+S obzirom na to da je samo mali broj ispitanika naveo da nikada ne koristi LLM-ove za otklanjanje grešaka u programskom kodu, dobijene rezultate nije moguće smatrati osnovom za donošenje opštih zaključaka. Ipak, odgovori ove grupe ispitanika pružaju uvid u moguće razloge zbog kojih pojedini studenti ne koriste LLM-ove, kao i u njihove stavove prema ovim alatima.
+
+Možemo primetiti da su sva četiri studenta kao razlog nekorišćenja navela da bi radije samostalno tražili grešku. da niko nije dao razlog da nije znao da LLM može da pomogne u pronalasku greške, da ne zna kako da formuliše pitanje za LLM, ili da korišćenje LLM-a nije dozvoljeno na predmetima koje sluša. Takođe, svi ispitanici odgovorili su da ne bi želeli da isprobaju LLM prilikom sledeći put kada bi naišli na grešku. Ovi odgovori ukazuju na to da nekorišćenje LLM-ova u ovoj grupi nije posledica nemogućnosti, već pre svega ličnih stavova i preferencija u vezi sa učenjem i rešavanjem programskih problema.
+
+Pored želje za samostalnim radom, odgovori ukazuju i na određene zabrinutosti u vezi sa korišćenjem LLM-ova, od kojih je najveća da bi njihovim korišćenjem manje naučili. Pored toga, pojedini studenti izrazili su zabrinutost u pogledu tačnosti predloga koje LLM generiše, kao i nespremnost da svoj programski kod dele sa ovakvim alatima.
+
+Dodatni uvid pruža poređenje očekivane korisnosti LLM-ova kod studenata koji ih ne koriste sa učestalošću korišćenja ovih alata kod studenata koji ih već primenjuju. Ako uporedimo odgovore na slici \ref{fig:ocekivanja} sa odgovorima za pitanje postavljeno studentima koji su odgovorili da koriste LLM, koji su dati na slici \ref{fig:koliko}, vidimo da studenti koje ne koriste LLM-ove imaju negativniji sentiment koliko bi LLM bio koristan u poređenju sa time koliko često je LLM korišćen za određene aktivnosti od strane studenta koji su se izjasnili da ga koriste. 
+
+Ako dodatno posmatramo odgovore date u otvorenom pitanju šta bi podstaklo studente da isprobaju LLM u budućnosti, možemo zaključiti da su glavni razlozi studenti ne koriste LLM-ove nezadovoljsto rada LLM-ova, bilo zbog očekivanog kvaliteta odgovora ili zbog etičkih razloga,  nedostatak potrebe za njihovim korišćenjem ili zato što smatraju da bi tako manje naučili.
+
 \section{Zaključak}
 \label{sec:zakljucak}
 
-Rad je na osnovu ankete sa 30 ispitanika ispitanika ustanovio da studenti u Srbiji većinski koriste LLM-ove u svrhe otklanjanja grešaka, da im je u tome najkorisniji za aspekte --- i ---, i da najčešće proveravaju ispravke koje im oni nude pre implementacije, uglavnom ličnim ili praktičnim proverama.
-Ustanovljeno je da pomažu samostalnom razumevanju, i da 
+Rad je na osnovu ankete sa 30 ispitanika ustanovio da studenti u Srbiji većinski koriste LLM-ove u svrhe otklanjanja grešaka, da im je u tome najkorisniji za aspekte pronalaženja uzroka greške i tumačenja poruke o greški, i da najčešće proveravaju ispravke koje im oni nude pre implementacije, uglavnom ličnim ili praktičnim proverama.
+Ustanovljeno je da pomažu samostalnom razumevanju, i da je njihova efikasnost često zadovoljavajuća. Ipak, ustanovili smo da oni koji ih ne koriste to često odlučuju iz želje za samostalnošću i manjku poverenja u sposobnosti LLM-ova.
+\newline
+Dalje istraživanje bi primarno bilo fokusirano na širi uzorak koji bi verodostonjnije modelirao realnu situaciju, kao i ponovnu izradu ankete kroz neki vremenski period, kako bi mogli pratiti promene pri korišćenju ove i dalje burno razvijajuće tehnologije.
+ 
 
 \clearpage
 \phantomsection
