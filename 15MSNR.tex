@@ -118,7 +118,7 @@
 % Kao podnaslov rada navedite osnovno pitanje na koje rad odgovara.
 \newcommand{\naslovRada}{Korišćenje velikih jezičkih modela za ispravku grešaka u programskom kodu od strane studenata}
 \newcommand{\podnaslovRada}{Kako studenti koriste LLM za otklanjanje grešaka u programskom kodu?}
-\newcommand{\prviAutor}{Matija Đođević, 1090/2026}
+\newcommand{\prviAutor}{Matija Đorđević, 1090/2026}
 \newcommand{\drugiAutor}{Filip Nedeljković, 1082/2026}
 \newcommand{\treciAutor}{Lazar Rajčić, 50/2022}
 \newcommand{\cetvrtiAutor}{Đorđe Mutavdžić, 1143/2026}
@@ -157,9 +157,9 @@ Veliki jezički modeli (LLM) sve više utiču na način na koji studenti rešava
 \section{Uvod}
 \label{sec:uvod}
 
-Od kako su alati zasnovani na velikim jezičkim modelima (eng. large language models, LLM) postali široko rasprostranjeni \cite{{liu2026}}, njihov uticaj na polje programiranja je bio izuzetno velik, pa se prirodno i postavljaju pitanja o obimu i vrsti njihovog uticaja na njegove pojedinačne aspekte. Jedan od izuzetno bitnih aspekata programiranja je upravo otklanjanje grešaka kada se na njih naiđe. Naime, greške u kodu su istorijski znane da dovode do mnogih problema, kako sigurnosnih, tako i finansijskih \cite{camridgeBillions}, što ukazuje na veliku šansu da se ova tehnologija, koju sve veći broj programera koristi, koristi i u svrhu njihovog suzbijanja.
+Otkako su alati zasnovani na velikim jezičkim modelima (eng. large language models, LLM) postali široko rasprostranjeni \cite{liu2026}, njihov uticaj na polje programiranja je bio izuzetno velik, pa se prirodno i postavljaju pitanja o obimu i vrsti njihovog uticaja na njegove pojedinačne aspekte. Jedan od izuzetno bitnih aspekata programiranja je upravo otklanjanje grešaka kada se na njih naiđe. Naime, greške u kodu su istorijski znane da dovode do mnogih problema, kako sigurnosnih, tako i finansijskih \cite{camridgeBillions}, što ukazuje na veliku šansu da se ova tehnologija, koju sve veći broj programera koristi, koristi i u svrhu njihovog suzbijanja.
 \newline
-Već su napravljeni mnogi istraživački radovi na slične teme. Na primer, u anketi  Sergejuke (Sergeyuka) i saradnika \cite{Sergeyuk} urađenoj sa 481 ispitanikom, vidimo da svega 24,7\% ispitanika nije koristilo veštačku inteligenciju u korist pisanja testova, dok je solidno više ispitanika, čak 34,5\%, odbilo korišćenje istih asistenata u svrhe trijažiranja bagova (eng. bug triaging). Bez ulaženja u razloge za tu razliku, jasno je i dalje da u oba aspekta, koji su ključni delovi otklanjanja grešaka u kodu postoji određena većina koja koristi LLM alate za njihovu izradu, što daje motivaciju za ovaj rad.
+Već su napravljeni mnogi istraživački radovi na slične teme. Na primer, u anketi  Sergejuk (Sergeyuk) i saradnika \cite{Sergeyuk} urađenoj sa 481 ispitanikom, vidimo da svega 24,7\% ispitanika nije koristilo veštačku inteligenciju u korist pisanja testova, dok je solidno više ispitanika, čak 34,5\%, odbilo korišćenje istih asistenata u svrhe trijažiranja bagova (eng. bug triaging). Bez ulaženja u razloge za tu razliku, jasno je i dalje da u oba aspekta, koji su ključni delovi otklanjanja grešaka u kodu postoji određena većina koja koristi LLM alate za njihovu izradu, što daje motivaciju za ovaj rad.
 \newline
 Kako bismo saznali više o načinu na koji se studenti u Srbiji, uglavnom sa Matematičkog fakulteta, odnose prema korišćenju LLM-ova u svrhe uklanjanja grešaka iz koda, osmislili smo i održali anketu pa zatim analizirali njene rezultate.
 \newline
@@ -170,7 +170,7 @@ Rad je napisan prema uputstvima za akademsko pisanje \cite{uputstvoak}, a rezult
 \section{Metodologija}
 \label{sec:Metodologija}
 \subsection{Cilj}
-\textbf{Glavni cilj ovog istraživačkog rada jeste da ogovorimo na naredna pitanja:}
+\textbf{Glavni cilj ovog istraživačkog rada jeste da odgovorimo na naredna pitanja:}
 
 \begin{itemize}
 \item
@@ -208,7 +208,7 @@ Pitanja su bila podeljena u 4 sekcije koje odgovaraju na odgovarajuća istraživ
 \subsection{Ispitanici}
 \label{subsec:ispitanici}
 
-Anketa je bila otvorena od 20. do 30. novembra 2026. godine, i za to vreme ju je popunilo 30 studenata. Studenti koji su je popunjavali su to uradlili dobrovoljnim odgovorm na poziv bez ikakve nadoknade, pa uzorak nije slučajan i rezultati ne opisuju sve studente. Dobijeni odgovori na tri opšta demografska pitanja
+Anketa je bila otvorena od 20. do 30. novembra 2026. godine, i za to vreme ju je popunilo 30 studenata. Studenti koji su je popunjavali su to uradili dobrovoljnim odgovorom na poziv bez ikakve nadoknade, pa uzorak nije slučajan i rezultati ne opisuju sve studente. Dobijeni odgovori na tri opšta demografska pitanja
 prikazani su u Tabeli~\ref{tab:ispitanici}. Većina ispitanika programira duže
 od pet godina, računajući i period pre fakulteta, i programira bar nekoliko
 puta nedeljno. Iako su studenti, ispitanici uglavnom nisu početnici u
@@ -252,23 +252,30 @@ a među preostalih deset takvih je dvoje.
 
 \subsection{Način korišćenja LLM-a}
 Pitanja u ovoj sekciji su namenjena analizi načina na koji studenti reaguju na pojavu greške, kao i specifičnosti korišćenja LLM-ova kada do iste dođe.
+
+Na pitanje šta najčešće prvo urade kada primete da njihov program ima grešku ili daje pogrešan rezultat, relativno manji procenat ljudi je odgovorilo da će se odmah obratiti LLM-u, ali vredi pomenuti da veliki udeo u tome ima većina koja preferira da samostalno analizira kod (53,8\%). Ukoliko posmatramo samo one kandidate koji će se odmah obratiti drugim izvorima, primećujemo da LLM-ovi duplo češće bivaju odabrani u odnosu na alternativne izvore, reprezentovanih sa 30,8\% naspram 15,4\% totalnih odgovora.
+
+Na pitanje koliko dugo u proseku pokušavaju samostalno da otklone grešku pre nego što zatraže pomoć od LLM-a, 34,6\% ispitanika je odgovorilo da se u prvih 5 minuta obratila LLM-u za pomoć pri otklanjanju greške, dok je taj broj porastao na preko 76,9\% do 15-og minuta. Upareno s prethodnim pitanjem, možemo posmatrati individualne odgovore kako bismo saznali više o vezama među podacima.
+
+Na primer, korisnici koji su izjasnili da im je prva opcija debager ili analogni alat su izjasnili da im treba 5-30 minuta da se obrate LLM-u za podršku, dok je pola ispitanika koji su pretraživali kroz internet ili dokumentaciju bili voljni da čekaju više od 30 minuta pre obraćanja LLM-u. Mora biti prihvaćeno doduše da bi zasnivanje bilo kakvih zaključaka o korelaciji među ovim odgovorima na ovako malom broju ispitanika koji su se za njih izjasnili (3 za debagere i 4 za internet i dokumentaciju) bilo brzopleto i neverodostojno.
 \newline
+U radu Haka i saradnika \cite{Hak}, pronađeno je da rad na problemima sa kojima studenti nisu već upoznati, ili pitanjima otvorenog tipa smanjuje vreme do prvog korišćenja LLM-a, kao i šansu njegovog korišćenja. Iako su njihovi zaključci bili zasnovani na rešavanju opštih programerskih problema, vredi držati na umu mogućnost ove veze i pri problemu otklanjanja grešaka u kodu, pa i toga da rezultati koje smo dobili u solidnoj meri mogu zavisiti od vrste koda na kojima ispitanici često rade, i njihovom razumevanju istih.
 
-\textbf{Kada primetite da vaš program ima grešku ili daje pogrešan rezultat, šta najčešće prvo uradite?} \newline
-Rezultati ukazuju na relativno manji procenat ljudi koji će se odmah obratiti LLM-u, ali vredi pomenuti da veliki udeo u tome ima većina koja preferira da samostalno analizira kod (53.8\%). Ukoliko posmatramo samo one kandidate koji će se odmah obratiti drugim izvorima, primećujemo da LLM-ovi duplo češće bivaju odabrani u odnosu na alternativne izvore, reprezentovanih sa 30.8\% naspram 15.4\% totalnih odgovora.
-\newline
-
-\textbf{Koliko dugo u proseku pokušavate samostalno da otklonite grešku pre nego što zatražite pomoć od LLM-a?} \newline
-Rezultati ukazuju da bi se 34.6\% ispitanika u prvih 5 minuta obratila LLM-u za pomoć pri otklanjanju greške, dok će taj broj porasti na preko 76.9\% do 15-og minuta. Upareno s prethodnim pitanjem, možemo posmatrati individualne odgovore kako bismo saznali više o vezama među podacima.\newline
-Na primer, korisnici koji su izjasnili da im je prva opcija debager ili analogni alat su izjasnili da im treba 5-30 minuta da se obrate LLM-u za podršku, dok je pola ispitanika koji su pretraživali kroz internet ili dokumentaciju bili voljni da čekaju više od 30 minuta pre obraćanja LLM-u. Mora biti prihvaćeno doduše da bi zasnivanje bilo kakvih zaključaka o korelaciji među ovim odgovorima na ovako malom broju ispitanika koji su se za njih izjasnili (3 za debagere i 4 za internet i dokumentaciju) bilo brzopleto i ne verodostojno.
-\newline
-U radu Haka (Hak) i saradnika \cite{Hak}, pronađeno je da rad na problemima sa kojima studenti nisu već upoznati, ili pitanjima otvorenog tipa smanjuje vreme do prvog korišćenja LLM-a, kao i šansu njegovog korišćenja. Iako su njihovi zaključci bili zasnovani na rešavanju opštih programerskih problema, vredi držati na umu mogućnost ove veze i pri problemu otklanjanja grešaka u kodu, pa i toga da rezultati koje smo dobili u solidnoj meri mogu zavisiti od vrste koda na kojima ispitanici često rade, i njihom razumevanju istih.
+\textbf{Provera ispravki koje predlaže LLM.} 
+Rezultati pokazuju da čak 42,3\% ispitanika često i 42,3\% uvek proverava ispravke koje predloži LLM. To ukazuje na to da studenti, uprkos oslanjanju na LLM prilikom otklanjanja grešaka, ne prihvataju njegove predloge bez provere. Iz ovoga možemo zaključiti da su studenti svesni mogućnosti da LLM generiše netačna ili neadekvatna rešenja.
 
 
+\textbf{Način komunikacije sa LLM-om.}
+Prilikom otklanjanja grešaka studenti najčešće koriste LLM tako što mu prosleđuju poruku o grešci koju dobijaju (84,6\%), opisuju problem i očekivano ponašanje programa (61,5\%) ili šalju deo koda u kojem sumnjaju da postoji greška (50\%). Sa druge strane, samo 3,8\% ispitanika traži od LLM-a da objasni izvršavanje programa korak po korak, dok 19,2\% traži pronalaženje logičkih grešaka u svom pristupu. Na osnovu ovih rezultata možemo zaključiti da studenti LLM prvenstveno koriste za identifikovanje uzroka konkretnih grešaka i dobijanje predloga za njihovo otklanjanje, dok ga znatno ređe koriste za detaljnu analizu izvršavanja programa i pronalaženje grešaka u samoj logici svog rešenja.
 
-\textbf{Koliko često koristite LLM za svaku od sledećih aktivnosti?}
 
-Ispitanici su zamoljeni da na skali od 1 do 5 procene koliko često koriste velike jezičke modele (LLM) za različite aktivnosti povezane sa otklanjanjem grešaka u programskom kodu, gde 1 označava da nikada, dok 5 da uvek koriste LLM za odgovarajuću aktivnost. Rezultati se mogu videti na slici \ref{fig:koliko}.
+\textbf{Način provere predloženih ispravki.}
+Prilikom provere predloženih ispravki studenti se uglavnom oslanjaju na ponovno pokretanje programa (88,5\%) i pažljivo čitanje izmenjenog koda (80,8\%). Interesantno je da veoma mali broj ispitanika upoređuje predloge sa drugim izvorima, poput Stack Overflow-a \cite{StackOF} i zvanične dokumentacije (svega 7,7\%, odnosno 3,8\% ispitanika). Ovo može ukazivati na promenu tradicionalnih navika u procesu rešavanja programerskih problema, gde direktna komunikacija sa LLM-om sve više zamenjuje samostalno pretraživanje različitih izvora informacija.
+
+
+\subsection{Učestalost korišćenja LLM-a za različite aktivnosti}
+
+Ispitanici su zamoljeni da na skali od 1 do 5 procene koliko često koriste velike jezičke modele za različite aktivnosti povezane sa otklanjanjem grešaka u programskom kodu, gde 1 označava da nikada, dok 5 da uvek koriste LLM za odgovarajuću aktivnost. Rezultati se mogu videti na slici \ref{fig:koliko}.
 
 
 \begin{figure}[htbp]
@@ -287,28 +294,15 @@ Ispitanici su zamoljeni da na skali od 1 do 5 procene koliko često koriste veli
 
 \textbf{Objašnjenje načina funkcionisanja predložene ispravke:} Najčešće odabrana ocena bila je 4, koju je dalo 8 studenata, ocenu 3 odabralo je 6, ocene 2 i 5 su dobile po 5 odgovora. Ocenu 1 odabrala su 2 studenta. Ukupno 50\% studenata ocenilo je učestalost korišćenja LLM-a za ovu aktivnost ocenom 4 ili 5. Prisutna je i značajna zastupljenost srednjih i nižih ocena.
 
-\textbf{Pisanje testa kojim se proverava ispravka:} 10 studenata je odabrao ocenu 2, ocenu 1 odabralo je 7, ocenu 5 njih 5, ocenu 3 njih 4. Nijedan student nije odabrao ocenu 4. Samo 19,2\% studenata dodelilo je ovoj aktivnosti ocenu 4 ili 5, dok je 65,4\% odabralo jednu od najnižih ocena (1 ili 2). Ovi ukazuje da studenti znatno ređe koriste LLM za pisanje testova kojima proveravaju ispravnost predložene ispravke u poređenju sa ostalim posmatranim aktivnostima. \newline
+\textbf{Pisanje testa kojim se proverava ispravka:} 10 studenata je odabrao ocenu 2, ocenu 1 odabralo je 7, ocenu 5 njih 5, ocenu 3 njih 4. Nijedan student nije odabrao ocenu 4. Samo 19,2\% studenata dodelilo je ovoj aktivnosti ocenu 4 ili 5, dok je 65,4\% odabralo jednu od najnižih ocena (1 ili 2). Ovo ukazuje da studenti znatno ređe koriste LLM za pisanje testova kojima proveravaju ispravnost predložene ispravke u poređenju sa ostalim posmatranim aktivnostima. \newline
 
-\textbf{U kom delu otklanjanja grešaka Vam je LLM najkorisniji?}
-
-Najveći broj studenata, 46,2\%, naveo je da im je LLM najkorisniji za pronalaženje uzroka greške. Sledeći najčešći odgovor bilo je tumačenje poruke o grešci, 30,8\%, zatim predlog, 19,2\%, 3,8\% navelo objašnjenje načina funkcionisanja predložene ispravke.
+Na pitanje u kom delu otklanjanja grešaka im je LLM najkorisniji, najveći broj studenata (46,2\%) naveo je da im je LLM najkorisniji za pronalaženje uzroka greške. Sledeći najčešći odgovor bilo je tumačenje poruke o grešci (30,8\%), zatim predlog ispravke koda (19,2\%), a 3,8\% navelo je objašnjenje načina funkcionisanja predložene ispravke.
 
 Može se primetiti da su najčešće odabrane opcije pronalaženje uzroka greške i tumačenje poruke o grešci, koje zajedno imaju 77\% ispitanika. Ovde vidimo sličnost sa odgovorima na prethodno pitanje, gde te dve aktivnosti imaju najveću prosečnu ocenu.
 
 Sa druge strane, manji broj studenata smatra da je LLM najkorisniji za predlaganje konkretne ispravke koda ili objašnjenje načina funkcionisanja predložene ispravke. Ovakva raspodela može ukazivati na to da studenti LLM više posmatraju kao alat za pomoć u razumevanju i analizi grešaka, a manje kao alat za proveru i validaciju rešenja.
 \newline
 
-\textbf{Provera ispravki koje predlaže LLM.} 
-Rezultati pokazuju da čak 42,3\% ispitanika često i 42,3\% uvek proverava ispravke koje predloži LLM. To ukazuje na to da studenti, uprkos oslanjanju na LLM prilikom otklanjanja grešaka, ne prihvataju njegove predloge bez provere. Iz ovoga možemo zaključiti da su studenti svesni mogućnosti da LLM generiše netačna ili neadekvatna rešenja.
-
-
-
-\textbf{Način komunikacije sa LLM-om.}
-Prilikom otklanjanja grešaka studenti najčešće koriste LLM tako što mu prosleđuju poruku o grešci koju dobijaju (84,6\%), opisuju problem i očekivano ponašanje programa (61,5\%) ili šalju deo koda u kojem sumnjaju da postoji greška (50\%). Sa druge strane, samo 3,8\% ispitanika traži od LLM-a da objasni izvršavanje programa korak po korak, dok 19,2\% traži pronalaženje logičkih grešaka u svom pristupu. Na osnovu ovih rezultata možemo zaključiti da studenti LLM prvenstveno koriste za identifikovanje uzroka konkretnih grešaka i dobijanje predloga za njihovo otklanjanje, dok ga znatno ređe koriste za detaljnu analizu izvršavanja programa i pronalaženje grešaka u samoj logici svog rešenja.
-
-
-\textbf{Način provere predloženih ispravki.}
-Prilikom provere predloženih ispravki studenti se uglavnom oslanjaju na ponovno pokretanje programa (88,5\%) i pažljivo čitanje izmenjenog koda (80,8\%). Interesantno je da veoma mali broj ispitanika upoređuje predloge sa drugim izvorima, poput Stack Overflow-a \cite{StackOF} i zvanične dokumentacije (svega 7,7\%, odnosno 3,8\% ispitanika). Ovo može ukazivati na promenu tradicionalnih navika u procesu rešavanja programerskih problema, gde direktna komunikacija sa LLM-om sve više zamenjuje samostalno pretraživanje različitih izvora informacija.
 
 \subsection{Kvalitet ispravki koje predlaže LLM}
 \label{kvalitet-ispravki}
@@ -323,7 +317,7 @@ nezadovoljan/na“ do „potpuno zadovoljan/na“. Za obe skale izračunati su p
 ukršteni su u Tabeli~\ref{tab:neuspeh-zadovoljstvo}: redovi prikazuju
 učestalost neuspešnih ispravki, a kolone zadovoljstvo njihovim kvalitetom.
 
-Neuspešnu ispravku doživeo je svaki ispitanik, ali najčešće povremeno (57,7\%). Svi odgovori koncentrisani su
+Neuspešnu ispravku doživeo je svaki ispitanik, ali najčešće povremeno (61,5\%). Svi odgovori koncentrisani su
 u tri srednje vrednosti skale (M = 3,15; Mdn = 3; SD = 0,61). Ispitanici se, dakle,
 uglavnom slažu: neuspešne ispravke su uobičajene, ali ne i stalan deo rada sa
 LLM-om.
@@ -388,18 +382,16 @@ radi bez izmena ulagali su manje truda u njegovu proveru
 istraživanju postavljena su drugačije, pa njegov rezultat ne potvrđuje naš,
 ali pokazuje da se slična veza na većem uzorku može uočiti.
 
+\subsection{Korisnost LLM-a za razumevanje i samostalno prepoznavanje grešaka prilikom otklanjanja grešaka}
+
+Ispitanici su bili pitani da ocenom od 1 do 5 ocene koliko im objašnjenja LLM-a pomažu u sledećim aspektima: razumevanje uzroka greške, razumevanje načina ispravljanja greške i samostalno prepoznavanje sličnih grešaka u budućnosti. Rezultati pokazuju da objašnjenja LLM-a najviše pomažu studentima u razumevanju uzroka greške, gde je 80,8\% ispitanika ocenilo ovaj aspekt ocenom 4 ili 5. Nešto slabije rezultate ima razumevanje načina ispravljanja greške, gde je 57,7\% ispitanika dalo ocenu 4 ili 5. Najmanje izražen uticaj primećuje se kod samostalnog prepoznavanja sličnih grešaka u budućnosti, gde je takvu ocenu dalo 46,2\% ispitanika. Iz ovoga možemo zaključiti da LLM studentima prvenstveno pomaže da razumeju zašto je do greške došlo, dok je njegov doprinos razvoju sposobnosti samostalnog prepoznavanja sličnih grešaka nešto manje izražen.
+
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=.95\linewidth]{razumevanje.png}
 \caption{Koliko Vam objašnjenja LLM-a pomažu u sledećim aspektima?}
 \label{fig:razumevanje}
 \end{figure}
-
-\subsection{Korisnost LLM-a za razumevanje i samostalno prepoznavanje grešaka prilikom otklanjanja grešaka}
-
-Ispitanici su bili pitani da ocenom od 1 do 5 ocene koliko im objašnjenja LLM-a pomažu u sledećim aspektima: razumevanje uzroka greške, razumevanje načina ispravljanja greške i samostalno prepoznavanje sličnih grešaka u budućnosti. Rezultati pokazuju da objašnjenja LLM-a najviše pomažu studentima u razumevanju uzroka greške, gde je 80,7\% ispitanika ocenilo ovaj aspekt ocenom 4 ili 5. Nešto slabije rezultate ima razumevanje načina ispravljanja greške, gde je 57,7\% ispitanika dalo ocenu 4 ili 5. Najmanje izražen uticaj primećuje se kod samostalnog prepoznavanja sličnih grešaka u budućnosti, gde je takvu ocenu dalo 46,2\% ispitanika. Iz ovoga možemo zaključiti da LLM studentima prvenstveno pomaže da razumeju zašto je do greške došlo, dok je njegov doprinos razvoju sposobnosti samostalnog prepoznavanja sličnih grešaka nešto manje izražen.
-
-
 
 \subsection{Korišćenje LLM-a za pronalaženje grešaka u tuđem kodu}
 
@@ -477,17 +469,11 @@ Na početno pitanje „Koliko često koristite LLM za otklanjanje grešaka u pro
 
 S obzirom na to da je samo mali broj ispitanika naveo da nikada ne koristi LLM-ove za otklanjanje grešaka u programskom kodu, dobijene rezultate nije moguće smatrati osnovom za donošenje opštih zaključaka. Ipak, odgovori ove grupe ispitanika pružaju uvid u moguće razloge zbog kojih pojedini studenti ne koriste LLM-ove, kao i u njihove stavove prema ovim alatima.\newline
 
-\textbf{Koji su razlozi zbog kojih do sada niste koristili LLM kada naiđete na grešku u kodu?}
+Na pitanje koji su razlozi zbog kojih do sada nisu koristili LLM kada su naišli na grešku u kodu, sva četiri studenta navela su da radije samostalno traže grešku. Troje od četvoro ispitanika smatra da bi korišćenjem LLM-a manje naučili, dok su po dva studenta navela da nisu imala potrebu za korišćenjem ovih alata, odnosno da ne žele da dele svoj programski kod sa LLM-ovima. Jedan student izrazio je zabrinutost da bi predlog koji LLM ponudi mogao biti netačan.\newline
 
-Sva četiri studenta navela su da radije samostalno traže grešku. Troje od četvoro ispitanika smatra da bi korišćenjem LLM-a manje naučili, dok su po dva studenta navela da nisu imala potrebu za korišćenjem ovih alata, odnosno da ne žele da dele svoj programski kod sa LLM-ovima. Jedan student izrazio je zabrinutost da bi predlog koji LLM ponudi mogao biti netačan.\newline
+Na pitanje da li bi želeli sledeći put kada naiđu na grešku da isprobaju LLM, za koji su ponuđeni odgovori bili „da“, „ne“ i „nisam siguran/na“, Sva četiri ispitanika odgovorila su sa ne. Ako posmatramo ovaj rezultat sa odgovorima na prethodno pitanje gde su svi ispitanici naveli da bi radije samostalno tražili grešku i da niko nije dao razlog vezan za nemogućnost korišćenja LLM-a, možemo zaključiti da njegovo nekorišćenje u ovoj grupi nije posledica nemogućnosti, već nedostatka želje.\newline
 
-\textbf{Da li biste želeli da isprobate LLM kada sledeći put naiđete na grešku u kodu?}
-
-Ponuđeni odgovori bili su „da“, „ne“ i „nisam siguran/na“. Sva četiri ispitanika odgovorila su sa ne. Ako posmatramo ovaj rezultat sa odgovorima na prethodno pitanje gde su svi ispitanici naveli da bi radije samostalno tražili grešku i da niko nije dao razlog vezan za nemogućnost korišćenja LLM-a, možemo zaključiti da njegovo nekorišćenje u ovoj grupi nije posledica nemogućnosti, već nedostatka želje.\newline
-
-\textbf{Koliko očekujete da bi Vam LLM bio koristan u svakoj od sledećih aktivnosti?}
-
-Ispitanici su zamoljeni da procene očekivanu korisnost LLM-ova za različite aktivnosti povezane sa otklanjanjem grešaka. Procenu su davali na skali od 1 do 5, gde je ocena 1 označavala da LLM ne bi bio nimalo koristan, a ocena 5 da bi bio izuzetno koristan. Aktivnosti su bile iste kao one za koje su studenti koji koriste LLM prethodno ocenjivali učestalost korišćenja. Na taj način omogućeno je poređenje očekivanja studenata koji ne koriste ove alate sa iskustvima studenata koji ih već koriste. Rezultati su prikazani na slici \ref{fig:ocekivanja}.
+Ispitanici su zamoljeni da procene očekivanu korisnost LLM-ova za različite aktivnosti povezane sa otklanjanjem grešaka. Procenu su davali na skali od 1 do 5, gde je  ocena 1 označavala da LLM ne bi bio nimalo koristan, a ocena 5 da bi bio izuzetno koristan. Aktivnosti su bile iste kao one za koje su studenti koji koriste LLM prethodno ocenjivali učestalost korišćenja. Na taj način omogućeno je poređenje očekivanja studenata koji ne koriste ove alate sa iskustvima studenata koji ih već koriste. Rezultati su prikazani na slici \ref{fig:ocekivanja}.
 
 
 \begin{figure}[htbp]
@@ -497,25 +483,19 @@ Ispitanici su zamoljeni da procene očekivanu korisnost LLM-ova za različite ak
 \label{fig:ocekivanja}
 \end{figure}
 
-Dva od četiri ispitanika ocenila su sve aktivnosti najnižom ocenom, odnosno ocenom 1. Jedan student je svim aktivnostima dodelio ocenu 2, dok je preostali student dao više ocene u poređenju sa ostalim ispitanicima. Ako uporedimo ove rezultate sa učestalošću korišćenja ovih alata kod studenata koji ih već primenjuju (slika \ref{fig:koliko}), vidimo da studenti koje ne koriste LLM-ove imaju negativniji sentiment koliko bi LLM bio koristan u poređenju sa time koliko često je LLM korišćen za određene aktivnosti od strane studenta koji su se izjasnili da ga koriste. \newline
+Dva od četiri ispitanika ocenila su sve aktivnosti najnižom ocenom, odnosno ocenom 1. Jedan student je svim aktivnostima dodelio ocenu 2, dok je preostali student dao više ocene u poređenju sa ostalim ispitanicima. Ako uporedimo ove rezultate sa učestalošću korišćenja ovih alata kod studenata koji ih već primenjuju (slika \ref{fig:koliko}), vidimo da studenti koji ne koriste LLM-ove imaju negativniji sentiment koliko bi LLM bio koristan u poređenju sa time koliko često je LLM korišćen za određene aktivnosti od strane studenata koji su se izjasnili da ga koriste. \newline
 
-\textbf{Šta bi Vas podstaklo da isprobate LLM za otklanjanje grešaka?}
-
-Na kraju upitnika postavljeno je neobavezno pitanje otvorenog tipa, kojim su ispitanici pozvani da navedu šta bi ih podstaklo da u budućnosti isprobaju LLM za otklanjanje grešaka. Odgovori studenata bili su:
-
-„Kada ne bi bio ilegalno treniran, jako loš, uništavao prirodu i mozak svojim korisnicima.“
-„Ako budem naišao na neki baš težak problem vezan sa nečim sa čim nemam iskustva, možda ću isprobam.“
-„Kada bi umeo da piše program u stilu kako sam ga ja do sada pisala.“
+Na kraju upitnika postavljeno je neobavezno pitanje otvorenog tipa, kojim su ispitanici pozvani da navedu šta bi ih podstaklo da u budućnosti isprobaju LLM za otklanjanje grešaka. Jedan student je naveo da bi možda koristio ako, prema njemu, llm prestao da bude ilegalno treniran i imao negativne efekte na prirodu i njegove korisnike. Drugi je naveo da bi možda isprobao LLM ako bi naišao na nepoznat problem koji nije sposoban samostalno da reši, a još jedan odgovor je glasio da bi ispitanik koristio LLM ako bi umeo da piše program u stilu u kojem je on do tad pisao.
 
 Posmatranjem ovih odgovora i rezultata prethodnih pitanja, možemo zaključiti da su glavni razlozi zbog kojih studenti ne koriste LLM-ove očekivani kvalitet odgovora, etički razlozi, nedostatak potrebe za njihovim korišćenjem ili zato što smatraju da bi tako manje naučili.
 
 \section{Zaključak}
 \label{sec:zakljucak}
 
-Rad je na osnovu ankete sa 30 ispitanika ustanovio da studenti u Srbiji većinski koriste LLM-ove u svrhe otklanjanja grešaka, da im je u tome najkorisniji za aspekte pronalaženja uzroka greške i tumačenja poruke o greški, i da najčešće proveravaju ispravke koje im oni nude pre implementacije, uglavnom ličnim ili praktičnim proverama.
+Rad je na osnovu ankete sa 30 ispitanika ustanovio da studenti u Srbiji većinski koriste LLM-ove u svrhe otklanjanja grešaka, da im je u tome najkorisniji za aspekte pronalaženja uzroka greške i tumačenja poruke o grešci, i da najčešće proveravaju ispravke koje im oni nude pre implementacije, uglavnom ličnim ili praktičnim proverama.
 Ustanovljeno je da pomažu samostalnom razumevanju, i da je njihova efikasnost često zadovoljavajuća. Ipak, ustanovili smo da oni koji ih ne koriste to često odlučuju iz želje za samostalnošću i manjku poverenja u sposobnosti LLM-ova.
 \newline
-Dalje istraživanje bi primarno bilo fokusirano na širi uzorak koji bi verodostonjnije modelirao realnu situaciju, kao i ponovnu izradu ankete kroz neki vremenski period, kako bi mogli pratiti promene pri korišćenju ove i dalje burno razvijajuće tehnologije.
+Dalje istraživanje bi primarno bilo fokusirano na širi uzorak koji bi verodostojnije modelirao realnu situaciju, kao i ponovnu izradu ankete kroz neki vremenski period, kako bi mogli pratiti promene pri korišćenju ove i dalje burno razvijajuće tehnologije.
  
 
 \clearpage
@@ -736,7 +716,7 @@ Ovde ćemo prikazati pitanja iz upitnika sa odgovarajućim ponuđenim odgovorima
 \section{Github repozitorijum za seminarski}
 \label{app:dodatakB}
 
-Github: \url{https://github.com/v1rtuoso/mnsr/blob/main/}
+Link do repozitorijuma: \url{https://github.com/v1rtuoso/mnsr/blob/main/}
 
 
 
@@ -762,21 +742,21 @@ Github: \url{https://github.com/v1rtuoso/mnsr/blob/main/}
 
 \begin{llmSpisak}
 \llmStavka[0]{U izradi rada nisu korišćeni alati zasnovani na veštačkoj inteligenciji.}
-\llmStavka[0]{U izradi rada korišćeni su sledeći alati zasnovani na veštačkoj inteligenciji: \underline{\hspace{4.5cm}}}
+\llmStavka[1]{U izradi rada korišćeni su sledeći alati zasnovani na veštačkoj inteligenciji: \underline{Chat-GPT, Claude-AI}}
 \end{llmSpisak}
 
 Ako su alati zasnovani na veštačkoj inteligenciji korišćeni, obeležite sve načine na koje su korišćeni.
 
 \textbf{1. Za pisani deo rada, alati zasnovani na veštačkoj inteligenciji su korišćeni za:}
 \begin{llmSpisak}
-\llmStavka[0]{Lekturu i ispravku gramatičkih i pravopisnih grešaka}
-\llmStavka[0]{Preformulisanje ili stilsku doradu teksta}
-\llmStavka[0]{Generisanje delova teksta}
+\llmStavka[1]{Lekturu i ispravku gramatičkih i pravopisnih grešaka}
+\llmStavka[1]{Preformulisanje ili stilsku doradu teksta}
+\llmStavka[1]{Generisanje delova teksta}
 \llmStavka[0]{Prevođenje teksta}
 \llmStavka[0]{Predlaganje strukture i organizacije rada}
 \llmStavka[0]{Objašnjavanje stručnih pojmova i koncepata}
 \llmStavka[0]{Pretraživanje, sažimanje ili tumačenje literature i drugih izvora}
-\llmStavka[0]{Obradu i analizu podataka ili tumačenje rezultata}
+\llmStavka[1]{Obradu i analizu podataka ili tumačenje rezultata}
 \llmStavka[0]{Izradu slika, dijagrama, tabela ili drugih grafičkih elemenata}
 \llmStavka[0]{Razmatranje ideja i mogućih pristupa}
 \llmStavka[0]{Rešavanje zadataka, izvođenje dokaza ili proveru rešenja}
@@ -785,11 +765,11 @@ Ako su alati zasnovani na veštačkoj inteligenciji korišćeni, obeležite sve 
 
 \textbf{2. Obavezne izjave}
 \begin{llmSpisak}
-\llmStavka[0]{Potvrđujem da su u ovoj izjavi navedeni svi načini na koje su alati zasnovani na veštačkoj inteligenciji korišćeni.}
-\llmStavka[0]{Potvrđujem da razumem i mogu da objasnim celokupan sadržaj, rezultate i tvrdnje u predatom radu, uključujući sve delove nastale uz pomoć alata zasnovanih na veštačkoj inteligenciji.}
-\llmStavka[0]{Preuzimam punu odgovornost za sadržaj, rezultate i tvrdnje iznete u predatom radu, uključujući njihovu tačnost i verodostojnost.}
-\llmStavka[0]{Potvrđujem da je konačna verzija rada rezultat mog rada i odluka i da korišćenje alata zasnovanih na veštačkoj inteligenciji nije zamenilo moje razumevanje i samostalno donošenje odluka u izradi rada.}
-\llmStavka[0]{Potvrđujem da, ako se to od mene zatraži, mogu da izmenim ili dopunim bilo koji deo rada bez korišćenja alata zasnovanih na veštačkoj inteligenciji.}
+\llmStavka[1]{Potvrđujem da su u ovoj izjavi navedeni svi načini na koje su alati zasnovani na veštačkoj inteligenciji korišćeni.}
+\llmStavka[1]{Potvrđujem da razumem i mogu da objasnim celokupan sadržaj, rezultate i tvrdnje u predatom radu, uključujući sve delove nastale uz pomoć alata zasnovanih na veštačkoj inteligenciji.}
+\llmStavka[1]{Preuzimam punu odgovornost za sadržaj, rezultate i tvrdnje iznete u predatom radu, uključujući njihovu tačnost i verodostojnost.}
+\llmStavka[1]{Potvrđujem da je konačna verzija rada rezultat mog rada i odluka i da korišćenje alata zasnovanih na veštačkoj inteligenciji nije zamenilo moje razumevanje i samostalno donošenje odluka u izradi rada.}
+\llmStavka[1]{Potvrđujem da, ako se to od mene zatraži, mogu da izmenim ili dopunim bilo koji deo rada bez korišćenja alata zasnovanih na veštačkoj inteligenciji.}
 \end{llmSpisak}
 
 \vspace{.35em}
